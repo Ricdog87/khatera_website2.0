@@ -44,9 +44,9 @@ export const navigation = [
   { label: 'Ratgeber', href: '/ratgeber' },
 ];
 
-/** Kennzahlen aus der bisherigen Website. */
+/** Kennzahlen. Jahre ab 2023 (fest in der Immobilienbranche, laut Text von Khatera vom 19.11.2026). */
 export const facts = [
-  { value: '5', unit: '+', label: 'Jahre Erfahrung im Home Staging' },
+  { value: '3', unit: '+', label: 'Jahre in der Immobilienbranche' },
   { value: '50', unit: '+', label: 'Kunden im Rhein-Main-Gebiet' },
   { value: '250', unit: '+', label: 'Kolleg:innen im Netzwerk der Staging Community' },
 ];

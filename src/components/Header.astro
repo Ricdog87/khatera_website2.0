@@ -47,7 +47,7 @@ const path = Astro.url.pathname;
           <li class="border-b border-line">
             <a href={item.href} class="mobile-link flex items-baseline justify-between py-4 font-display text-[2.125rem] leading-tight text-ink-900">
               {item.label}
-              <span class="label text-olive-700">0{i + 1}</span>
+              <span class="label text-cognac-700">0{i + 1}</span>
             </a>
           </li>
         ))}
@@ -90,10 +90,10 @@ const path = Astro.url.pathname;
   }
   .nav-link:hover, .nav-link[aria-current='page'] { background-size: 100% 1px; }
 
-  .header-cta { background: var(--color-olive-600); color: var(--color-paper); }
-  .header-cta:hover { background: var(--color-graphit-800); }
+  .header-cta { background: var(--color-cognac-600); color: var(--color-paper); }
+  .header-cta:hover { background: var(--color-espresso-800); }
   .site-header[data-solid='false'] .header-cta { background: var(--color-paper); color: var(--color-ink-900); }
-  .site-header[data-solid='false'] .header-cta:hover { background: var(--color-sand-400); }
+  .site-header[data-solid='false'] .header-cta:hover { background: var(--color-caramel-400); }
 
   .bar { transition: transform 400ms var(--ease-expo); }
   .menu-toggle[aria-expanded='true'] .bar:first-child { transform: translateY(4.5px) rotate(45deg); }

@@ -1,6 +1,6 @@
 # Übergabe: khatera-gross.de
 
-Stand: 11. November 2026 · Demo: https://khatera-relaunch.vercel.app · Repository: `Ricdog87/khatera_website2.0`, Branch `claude/eager-bardeen-5ntj1o`
+Stand: 19. November 2026 · Demo: https://khatera-relaunch.vercel.app · Repository: `Ricdog87/khatera_website2.0`, Branch `claude/eager-bardeen-5ntj1o`
 
 ## 1. Was übergeben wird
 
@@ -11,7 +11,7 @@ Stand: 11. November 2026 · Demo: https://khatera-relaunch.vercel.app · Reposit
 | Einsatzgebiet | gesamtes Rhein-Main-Gebiet, Musterwohnungen bundesweit |
 | Funktionen | Paketauswahl mit Anfrageformular, Vorher/Nachher-Schieberegler (Startseite und Fix & Flip), mobile Anruf-/WhatsApp-Leiste, Google-Bewertungsbutton. Bewusst ohne Preise: jedes Angebot individuell nach Erstgespräch. |
 | Name und Logo | Die Website heißt **KG Homestaging**. Das Logo „KG \| HOMESTAGING“ ist aus den Original-Buchstaben der bisherigen Wortmarke gebaut. Inhaberin Khatera Gross steht weiter im Impressum und auf „Über mich“. |
-| Design | CI-Farben (helles Grau, Oliv, Anthrazit, Sand), Profi-Fotos MKG |
+| Design | Farbwelt aus Khateras Präsentation: Espresso, Braun und Cognac auf warmem Creme (Farbwerte in `src/styles/global.css`), Profi-Fotos MKG |
 | Qualität | Lighthouse mobil 99–100 in Performance, Barrierefreiheit, Best Practices und SEO; 30 Seiten ohne tote Links, je eine H1, Titel und Beschreibungen in Google-Länge |
 | Datenschutz | keine Cookies, kein Tracking, Schriften und Bilder lokal, daher kein Cookie-Banner nötig |
 

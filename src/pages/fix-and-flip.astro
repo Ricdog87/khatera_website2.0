@@ -12,8 +12,8 @@ import Faq from '../components/Faq.astro';
 import CtaBand from '../components/CtaBand.astro';
 import { faqSchema, type Frage } from '../content/faq';
 
-import loft from '../assets/images/loft/home-staging-loft-wohnbereich.jpg';
-import treppe from '../assets/images/loft/home-staging-loft-treppe.jpg';
+import wohnEssen from '../assets/images/projekte/home-staging-wohn-essbereich-offene-kueche.jpg';
+import bodenheimKueche from '../assets/images/bodenheim/home-staging-kueche-essbereich-bodenheim.jpg';
 
 const leistungen = [
   { titel: 'Beratung vor der Sanierung', text: 'Welche Böden, Fliesen und Wandfarben verkaufen sich in Ihrer Lage? Ich berate Sie, bevor das Budget verbaut ist, damit Sanierung und Inszenierung zusammenpassen.' },
@@ -35,7 +35,7 @@ const fragen: Frage[] = [
   { frage: 'Wie schnell kann das Staging nach der Sanierung stehen?', antwort: 'Wenn wir früh planen, steht das Konzept bereits während der Sanierung. Der Aufbau dauert meist nur einen Tag, sodass Fotos und Vermarktung direkt nach der Endreinigung starten können.' },
   { frage: 'Gibt es Konditionen für mehrere Objekte?', antwort: 'Ja. Für Investoren mit mehreren Objekten im Jahr biete ich eine Rahmenvereinbarung mit festen Preisen und priorisierten Terminen an.' },
 ];
-const og = await ogBild(loft);
+const og = await ogBild(wohnEssen);
 const paare = vorherNachherPaare();
 ---
 
@@ -51,8 +51,8 @@ const paare = vorherNachherPaare();
     title="Saniert. Inszeniert."
     em="Verkauft."
     intro="Ein frisch saniertes, leeres Objekt zeigt viel Arbeit, aber wenig Gefühl. Ich mache Ihre Immobilie in kurzer Zeit verkaufsfertig, damit Ihr Kapital schnell wieder frei ist."
-    bild={loft}
-    bildAlt="Saniertes Loft mit Sitzlandschaft nach dem Home Staging"
+    bild={wohnEssen}
+    bildAlt="Sanierte Wohnung nach dem Home Staging: Wohnbereich mit Sofa, runder Esstisch und offene Küche"
     cta={{ label: 'Objekt anfragen', href: '/kontakt?paket=fixflip' }}
     cta2={{ label: 'Rechenbeispiel', href: '#rechnung' }}
   />
@@ -70,7 +70,7 @@ const paare = vorherNachherPaare();
       <div class="mt-14 grid gap-px border border-ink-900/10 bg-ink-900/10 md:grid-cols-2">
         {leistungen.map((l, i) => (
           <div class="bg-linen p-8 md:p-10" data-reveal style={`--d:${i % 2}`}>
-            <p class="font-display text-[3rem] leading-none text-olive-700 italic lining-nums">0{i + 1}</p>
+            <p class="font-display text-[3rem] leading-none text-cognac-700 italic lining-nums">0{i + 1}</p>
             <h3 class="mt-6 text-title">{l.titel}</h3>
             <p class="mt-4 max-w-xl text-ink-600">{l.text}</p>
           </div>
@@ -104,7 +104,7 @@ const paare = vorherNachherPaare();
         {rechnung.map((r, i) => (
           <div class:list={['flex items-baseline justify-between gap-6 border-b py-5', i === rechnung.length - 1 ? 'border-ink-900' : 'border-line']}>
             <dt class="text-ink-600">{r.label}</dt>
-            <dd class:list={['font-display text-[1.75rem] leading-none whitespace-nowrap lining-nums', i === rechnung.length - 1 && 'text-olive-600']}>{r.wert}</dd>
+            <dd class:list={['font-display text-[1.75rem] leading-none whitespace-nowrap lining-nums', i === rechnung.length - 1 && 'text-cognac-600']}>{r.wert}</dd>
           </div>
         ))}
         </dl>
@@ -116,9 +116,9 @@ const paare = vorherNachherPaare();
   <section class="overflow-hidden">
     <div class="container-page">
       <div class="overflow-hidden" data-reveal="image">
-        <Photo src={treppe} alt="Loft mit offener Stahltreppe zur Galerie" widths={[768, 1440, 1920, 2600]} sizes="(min-width: 1472px) 1400px, 100vw" class="aspect-[21/9] w-full object-cover" />
+        <Photo src={bodenheimKueche} alt="Kernsanierte Wohnung in Bodenheim nach dem Home Staging: Küche mit Essplatz, Regal und Kunstdrucken" widths={[768, 1440, 1920, 2600]} sizes="(min-width: 1472px) 1400px, 100vw" class="aspect-[21/9] w-full object-cover" />
       </div>
-      <p class="mt-3 mb-[var(--section)] text-small text-ink-600">Loft mit Galerie, Gewerbe zu Wohnen · <a href="/projekte" class="link-line text-ink-900">Alle Projekte</a></p>
+      <p class="mt-3 mb-[var(--section)] text-small text-ink-600">Wohnung in Bodenheim, kernsaniert und inszeniert · <a href="/projekte" class="link-line text-ink-900">Alle Projekte</a></p>
     </div>
   </section>
 

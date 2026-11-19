@@ -15,10 +15,10 @@ const schritte = [
     <ol class="mt-16 grid gap-px overflow-hidden border border-line bg-line md:grid-cols-2 xl:grid-cols-4">
       {schritte.map((s, i) => (
         <li class="flex flex-col bg-paper p-7 md:p-9" data-reveal style={`--d:${i}`}>
-          <span class="font-display text-[4.5rem] leading-none text-sand-400 italic">{String(i + 1).padStart(2, '0')}</span>
+          <span class="font-display text-[4.5rem] leading-none text-caramel-400 italic">{String(i + 1).padStart(2, '0')}</span>
           <h3 class="mt-8 text-title">{s.titel}</h3>
           <p class="mt-4 flex-1 text-ink-600">{s.text}</p>
-          <p class="label mt-8 text-olive-700">{s.dauer}</p>
+          <p class="label mt-8 text-cognac-700">{s.dauer}</p>
         </li>
       ))}
     </ol>

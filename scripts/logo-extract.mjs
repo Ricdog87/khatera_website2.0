@@ -8,7 +8,7 @@ const ids = spec.split(',').flatMap((r) => {
   const [a, b = a] = r.split('-').map(Number);
   return Array.from({ length: b - a + 1 }, (_, k) => a + k);
 });
-const browser = await chromium.launch();
+const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH || undefined });
 const page = await browser.newPage();
 await page.setContent(`<body style="margin:0">${fs.readFileSync(src, 'utf8').replace(/<\?xml[^>]*>/, '').replace(/<\/?page(Set)?>/g, '')}</body>`);
 const svg = await page.evaluate((ids) => {

@@ -70,7 +70,7 @@ const og = await ogBild(kueche);
       <div class="mt-14 grid gap-px border border-ink-900/10 bg-ink-900/10 md:grid-cols-2">
         {leistungen.map((l, i) => (
           <div class="bg-linen p-8 md:p-10" data-reveal style={`--d:${i % 2}`}>
-            <p class="font-display text-[3rem] leading-none text-olive-700 italic lining-nums">0{i + 1}</p>
+            <p class="font-display text-[3rem] leading-none text-cognac-700 italic lining-nums">0{i + 1}</p>
             <h3 class="mt-6 text-title">{l.titel}</h3>
             <p class="mt-4 max-w-xl text-ink-600">{l.text}</p>
           </div>
@@ -96,7 +96,7 @@ const og = await ogBild(kueche);
       <ol class="mt-14 grid gap-px overflow-hidden border border-ink-900/10 bg-ink-900/10 md:grid-cols-2 xl:grid-cols-4">
         {ablauf.map((s, i) => (
           <li class="flex flex-col bg-linen p-7 md:p-9" data-reveal style={`--d:${i}`}>
-            <span class="font-display text-[4rem] leading-none text-sand-400 italic lining-nums">{String(i + 1).padStart(2, '0')}</span>
+            <span class="font-display text-[4rem] leading-none text-caramel-400 italic lining-nums">{String(i + 1).padStart(2, '0')}</span>
             <h3 class="mt-6 text-title">{s.titel}</h3>
             <p class="mt-4 text-ink-600">{s.text}</p>
           </li>

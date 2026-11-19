@@ -16,7 +16,7 @@ Alles hier ist auf der Website schon als sinnvoller Platzhalter gefüllt. Bitte 
 | Makler-Partnermodell | feste Partnerkonditionen, priorisierte Termine, Abrechnung über Makler oder Eigentümer | `/makler-bautraeger` |
 | Extras | Moodboard & Einrichtungsplan, Fotografie über Partner, Handwerker-Koordination (kein virtuelles Staging) | `site.ts` → `extras` |
 | WhatsApp | Button auf dem Handy mit der Mobilnummer. Falls kein WhatsApp Business genutzt wird: entfernen | `MobileBar.astro` |
-| Kennzahlen | 5+ Jahre, 50+ Kunden, Netzwerk 250+ | `site.ts` → `facts` |
+| Kennzahlen | 3+ Jahre in der Immobilienbranche (seit 2023, laut neuem Über-mich-Text; vorher „5+ Jahre Home Staging“), 50+ Kunden, Netzwerk 250+ | `site.ts` → `facts` |
 
 ## Aus dem Meeting vom 21.10. (umgesetzt, bitte prüfen)
 
@@ -99,4 +99,15 @@ Wartet auf Khatera:
 | IONOS-Rechnung | Tarif prüfen, DNS-Zugang für Go-live | Do, 12.11. |
 | Entscheidung Domain (`khatera-gross.de` oder `kg-homestaging.de`) | Go-live, Werbematerial für den 17.11. | vor Druck |
 | Abschließende Durchsicht der gesamten Website | Freigabe | nach Go-live-Stand |
+
+## Stand 19.11. (umgesetzt, bitte prüfen)
+
+- **Farben:** Oliv ist komplett ersetzt durch die Farbwelt der Präsentation: Espresso (dunkle Flächen, Footer), Cognac-Braun (Buttons, Akzente, Farbfläche) und helles Cognac (Akzente auf dunkel), dazu warmes Creme als Hintergrund. Favicon und Vorschaubild sind neu erzeugt.
+- **Leitsatz aus der Präsentation** als Cognac-Fläche auf der Startseite: „Käufer entscheiden mit dem Bauch und begründen mit dem Kopf.“
+- **Über mich:** Neuer Text von Khatera im Wortlaut. Der kurze Einstieg darüber nennt nur noch Gründerin, Region, IHK und DGHR. Auf der Startseite steht eine gekürzte Fassung desselben Textes.
+- **Kennzahl:** „5+ Jahre Erfahrung im Home Staging“ passte nicht zum neuen Text (Start 2022/2023) und lautet jetzt „3+ Jahre in der Immobilienbranche“. **Bitte bestätigen oder korrigieren.**
+- **Startbild:** MKG_0322 (Pflanze im Korb, Wohnbereich unscharf dahinter). Das bisherige Startbild bleibt im Projekt „Haus mit Fernblick“.
+- **Fix & Flip:** Kopfbild MKG_0052 (Wohn-Essbereich mit offener Küche), darunter die Küche aus Bodenheim (MKG_0352). Bodenheim ist auf der Projektseite jetzt als „Fix & Flip, Komplett-Staging“ geführt und hat die Küche als zusätzliches Bild.
+- **Porträt:** Hochauflösende Fassung aus dem Drive-Ordner „Poträt“ ersetzt das hochskalierte Bild.
+- **Offen:** Die drei Originalfotos aus der Präsentation (Kernsanierung, fertig saniert, gestaged) für einen echten Vorher/Nachher-Regler auf Fix & Flip.
 

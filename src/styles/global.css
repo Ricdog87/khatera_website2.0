@@ -1,24 +1,24 @@
 @import "tailwindcss";
 
-/* Designsystem aus der Geschäftsausstattung: Anthrazit, Sand und dezentes Oliv auf hellem Grau. Fotos tragen, Typografie flüstert. */
+/* Designsystem: Espresso, Braun und Cognac auf warmem Creme. Fotos tragen, Typografie flüstert. */
 @theme {
   --color-*: initial;
   --color-transparent: transparent;
   --color-current: currentColor;
   --color-white: #ffffff;
 
-  /* Abgestimmt mit Khatera (Meeting 21.10.): helles Grau statt Beige, dezentes Oliv als Akzent, kein Blau */
-  --color-paper: #f4f4f1;       /* Hintergrund, helles Grau */
-  --color-linen: #e8e8e3;       /* Flächen, Karten */
-  --color-line: #d5d5ce;        /* Linien auf hell */
-  --color-sand-400: #bbb494;    /* CI-Sand, nur Flächen, Linien, Text auf dunkel */
-  --color-olive-700: #575b3f;   /* Labels auf hell (6,4:1) */
-  --color-olive-600: #676c4a;   /* Akzent, Buttons (5,0:1) */
-  --color-graphit-800: #2a2b27; /* dunkle Sektionen */
-  --color-graphit-950: #1e1e1d; /* Footer, CI-Anthrazit */
-  --color-ink-900: #1f201d;     /* Text */
-  --color-ink-600: #5b5c56;     /* Sekundärtext (6,1:1) */
-  --color-mist: #b8b8b0;        /* Sekundärtext auf dunkel (7,1:1) */
+  /* Farbwelt aus Khateras Präsentation (19.11.): Espresso, Braun und Cognac auf warmem Creme. Kein Oliv, kein Blau. */
+  --color-paper: #f6f1eb;         /* Hintergrund, warmes Creme */
+  --color-linen: #ede5d9;         /* Flächen, Karten, Beige */
+  --color-line: #ddd3c6;          /* Linien auf hell */
+  --color-caramel-400: #c9966f;   /* helles Cognac: Akzent und Labels auf dunkel (5,9:1 auf Espresso) */
+  --color-cognac-700: #874c30;    /* Labels auf hell (6,0:1) */
+  --color-cognac-600: #9a5b3a;    /* Akzent, Buttons, Farbflächen (4,8:1) */
+  --color-espresso-800: #342c28;  /* dunkle Sektionen */
+  --color-espresso-950: #2a2421;  /* Footer, Espresso */
+  --color-ink-900: #2a2420;       /* Text */
+  --color-ink-600: #62574f;       /* Sekundärtext (6,2:1) */
+  --color-mist: #c5b9ad;          /* Sekundärtext auf dunkel (8,0:1) */
 
   --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
   --font-sans: var(--font-jost), "Jost", Arial, sans-serif;
@@ -85,10 +85,10 @@
 
   p { text-wrap: pretty; }
 
-  ::selection { background: var(--color-sand-400); color: var(--color-ink-900); }
+  ::selection { background: var(--color-caramel-400); color: var(--color-ink-900); }
 
   :focus-visible {
-    outline: 2px solid var(--color-olive-600);
+    outline: 2px solid var(--color-cognac-600);
     outline-offset: 3px;
   }
 
@@ -149,14 +149,14 @@
   .btn svg { transition: transform 400ms var(--ease-expo); }
   .btn:hover svg { transform: translateX(4px); }
 
-  .btn-primary { background: var(--color-olive-600); color: var(--color-paper); }
-  .btn-primary:hover { background: var(--color-graphit-800); }
+  .btn-primary { background: var(--color-cognac-600); color: var(--color-paper); }
+  .btn-primary:hover { background: var(--color-espresso-800); }
 
   .btn-dark { background: var(--color-ink-900); color: var(--color-paper); }
-  .btn-dark:hover { background: var(--color-olive-600); }
+  .btn-dark:hover { background: var(--color-cognac-600); }
 
   .btn-light { background: var(--color-paper); color: var(--color-ink-900); }
-  .btn-light:hover { background: var(--color-sand-400); }
+  .btn-light:hover { background: var(--color-caramel-400); }
 
   .btn-ghost { border-color: currentColor; color: inherit; }
   .btn-ghost:hover { background: var(--color-ink-900); border-color: var(--color-ink-900); color: var(--color-paper); }
@@ -178,7 +178,7 @@
     position: absolute;
     inset: 0;
     z-index: -1;
-    background: var(--color-sand-400);
+    background: var(--color-caramel-400);
     opacity: 0.07;
     -webkit-mask: var(--kg-kachel) 0 0 / 132px auto repeat;
     mask: var(--kg-kachel) 0 0 / 132px auto repeat;
@@ -202,9 +202,9 @@
   .prose-kg ul { list-style: none; padding: 0; }
   .prose-kg ul li { position: relative; padding-left: 1.5rem; }
   .prose-kg ul li + li { margin-top: 0.5rem; }
-  .prose-kg ul li::before { content: ""; position: absolute; left: 0; top: 0.8em; width: 0.6rem; height: 1px; background: var(--color-olive-700); }
+  .prose-kg ul li::before { content: ""; position: absolute; left: 0; top: 0.8em; width: 0.6rem; height: 1px; background: var(--color-cognac-700); }
   .prose-kg ol { list-style: decimal; padding-left: 1.25rem; }
-  .prose-kg a { color: var(--color-olive-600); text-decoration: underline; text-underline-offset: 0.2em; }
+  .prose-kg a { color: var(--color-cognac-600); text-decoration: underline; text-underline-offset: 0.2em; }
   .prose-kg table {
     display: block;
     width: 100%;
@@ -226,17 +226,17 @@
     font-weight: 500;
     letter-spacing: 0.18em;
     text-transform: uppercase;
-    color: var(--color-olive-700);
+    color: var(--color-cognac-700);
     border-bottom-color: var(--color-ink-900);
   }
   .prose-kg blockquote {
-    border-left: 1px solid var(--color-sand-400);
+    border-left: 1px solid var(--color-caramel-400);
     padding-left: 1.5rem;
     font-family: var(--font-display);
     font-style: italic;
     font-size: var(--text-title);
     line-height: 1.25;
-    color: var(--color-olive-600);
+    color: var(--color-cognac-600);
   }
 }
 

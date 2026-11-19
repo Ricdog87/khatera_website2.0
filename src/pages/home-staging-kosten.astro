@@ -27,8 +27,8 @@ const faktoren = [
   <section class="pt-10 pb-[calc(var(--section)*0.6)] md:pt-16">
     <div class="container-page grid gap-8 lg:grid-cols-12 lg:items-end">
       <div class="lg:col-span-8">
-        <p class="label rule text-olive-700" data-reveal>Pakete & Ablauf</p>
-        <h1 class="mt-6 text-display" data-reveal style="--d:1">Drei Pakete. <em class="text-olive-600">Ein persönliches Angebot.</em></h1>
+        <p class="label rule text-cognac-700" data-reveal>Pakete & Ablauf</p>
+        <h1 class="mt-6 text-display" data-reveal style="--d:1">Drei Pakete. <em class="text-cognac-600">Ein persönliches Angebot.</em></h1>
       </div>
       <p class="text-lead text-ink-600 lg:col-span-4" data-reveal style="--d:2">
         Jede Immobilie ist anders. Deshalb gibt es bei mir keine Preisliste, sondern ein Angebot, das wir gemeinsam im Gespräch auf Ihr Projekt abstimmen. Transparent und ohne versteckte Kosten.
@@ -67,7 +67,7 @@ const faktoren = [
       <div class="grid gap-px border border-line bg-line sm:grid-cols-2 lg:col-span-6 lg:col-start-7">
         {faktoren.map((f, i) => (
           <div class="bg-paper p-7" data-reveal style={`--d:${i}`}>
-            <p class="font-display text-[2.5rem] leading-none text-sand-400 italic">0{i + 1}</p>
+            <p class="font-display text-[2.5rem] leading-none text-caramel-400 italic">0{i + 1}</p>
             <h3 class="mt-5 text-[1.75rem] leading-tight">{f.titel}</h3>
             <p class="mt-3 text-small text-ink-600">{f.text}</p>
           </div>
@@ -84,13 +84,13 @@ const faktoren = [
           <div class="bg-paper p-7" data-reveal style={`--d:${i}`}>
             <h3 class="text-[1.75rem] leading-tight">{e.name}</h3>
             <p class="mt-3 text-small text-ink-600">{e.text}</p>
-            <p class="label mt-6 text-olive-700">Auf Anfrage</p>
+            <p class="label mt-6 text-cognac-700">Auf Anfrage</p>
           </div>
         ))}
       </div>
-      <div class="mt-12 flex flex-col gap-5 bg-graphit-800 p-8 text-paper md:flex-row md:items-center md:justify-between md:p-10" data-reveal>
+      <div class="mt-12 flex flex-col gap-5 bg-espresso-800 p-8 text-paper md:flex-row md:items-center md:justify-between md:p-10" data-reveal>
         <div>
-          <p class="label text-sand-400">Makler & Bauträger</p>
+          <p class="label text-caramel-400">Makler & Bauträger</p>
           <p class="mt-3 font-display text-[1.875rem] leading-tight">Mehrere Objekte im Jahr? Für Partner gibt es feste Konditionen.</p>
         </div>
         <a href="/makler-bautraeger" class="btn btn-light shrink-0">Partnermodell <Arrow /></a>
