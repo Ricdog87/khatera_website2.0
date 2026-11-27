@@ -1,6 +1,6 @@
 # Übergabe: khatera-gross.de
 
-Stand: 19. November 2026 · Demo: https://khatera-relaunch.vercel.app · Repository: `Ricdog87/khatera_website2.0`, Branch `claude/eager-bardeen-5ntj1o`
+Stand: 27. November 2026 · Demo: https://khatera-relaunch.vercel.app · Repository: `Ricdog87/khatera_website2.0`, Branch `claude/eager-bardeen-5ntj1o`
 
 ## 1. Was übergeben wird
 
@@ -40,16 +40,28 @@ Stand Meeting 11.11.: Die Website läuft künftig auf **Vercel**, die Domain wir
 - **Domain:** Der alte Name soll vollständig weg, die Domain `khatera-gross.de` enthält ihn aber. `kg-homestaging.de` war am 11.11. frei. Bitte vor dem Druck der Werbematerialien entscheiden, welche Adresse dort steht. Bei Wechsel: `site` in `astro.config.mjs`, `company.url` und `company.email` in `src/config/site.ts` sowie `HOST` in `scripts/indexnow.mjs` anpassen, alte Domain per 301 weiterleiten.
 - **Formular-Schlüssel:** Auf web3forms.com mit der Geschäfts-E-Mail einen Access Key anlegen.
 
-**Schritte auf Vercel**
+**Stand 27.11.: Vercel ist vorbereitet, es fehlen nur noch die DNS-Einträge bei IONOS**
 
-1. Projekt `khatera-relaunch` → Settings → Environment Variables (Production): `PUBLIC_INDEXABLE=true` und `PUBLIC_WEB3FORMS_KEY=<key>`.
-2. Settings → Domains: Domain und `www`-Variante hinzufügen. Vercel zeigt die nötigen DNS-Einträge.
-3. Bei IONOS unter Domains → DNS: A-Eintrag `@` auf die von Vercel genannte IP, CNAME `www` auf den von Vercel genannten Host. **MX-Einträge nicht anfassen**, sonst fällt das E-Mail-Postfach aus.
-4. Neu deployen (Redeploy im Vercel-Dashboard), damit die Variablen greifen.
-5. Testen: Startseite, `/kontakt` (Testanfrage), `/about-us` (muss auf `/ueber-mich` leiten), `www` (muss auf ohne `www` leiten), `/robots.txt` (darf nicht mehr sperren).
-6. Google Search Console: Domain bestätigen, `/sitemap-index.xml` einreichen. Bing Webmaster Tools: Site importieren, danach `npm run indexnow`.
-7. Google-Unternehmensprofil: Name „KG Homestaging“, Website-Link, direkten Bewertungslink in `src/config/site.ts` als `googleReviewUrl` eintragen.
-8. Framer-Abo kündigen. IONOS-Tarif anhand der Rechnung prüfen: Für diesen Weg wird nur Domain und E-Mail gebraucht, kein Webspace.
+Erledigt:
+- `khatera-gross.de` ist im Vercel-Projekt `khatera-relaunch` als Hauptdomain angelegt, `www.khatera-gross.de` leitet dauerhaft darauf weiter.
+- `PUBLIC_INDEXABLE=true` ist für Production gesetzt. Die Website ist damit für Google und KI-Crawler freigegeben.
+
+Noch zu tun bei IONOS (Domains & SSL → `khatera-gross.de` → DNS):
+
+| Typ | Hostname | Bisher (Framer) | Neu (Vercel) |
+|---|---|---|---|
+| A | `@` | `31.43.160.6` und `31.43.161.6` | `216.198.79.1` (zweiten A-Eintrag löschen) |
+| CNAME | `www` | `sites.framer.app` | `57b05a61dae418af.vercel-dns-017.com` |
+
+**Nicht anfassen:** MX (`mx00.ionos.de`, `mx01.ionos.de`) und TXT/SPF. Daran hängt das E-Mail-Postfach.
+
+Danach:
+1. 5 bis 60 Minuten warten, Vercel stellt das SSL-Zertifikat automatisch aus.
+2. Testen: Startseite, `/kontakt` (Testanfrage), `/about-us` (muss auf `/ueber-mich` leiten), `www` (muss auf ohne `www` leiten).
+3. Google Search Console: Domain bestätigen, `/sitemap-index.xml` einreichen. Bing Webmaster Tools: Site importieren, danach `npm run indexnow`.
+4. Google-Unternehmensprofil: Name „KG Homestaging“, Website-Link, direkten Bewertungslink in `src/config/site.ts` als `googleReviewUrl` eintragen.
+5. Formular: Auf web3forms.com einen Access Key anlegen und in Vercel als `PUBLIC_WEB3FORMS_KEY` (Production) hinterlegen. Bis dahin öffnet das Formular das E-Mail-Programm des Besuchers.
+6. Framer-Abo kündigen, sobald alles läuft. IONOS wird nur noch für Domain und E-Mail gebraucht.
 
 **Alternative ohne Vercel:** `PUBLIC_INDEXABLE=true PUBLIC_WEB3FORMS_KEY=<key> npm run build:ionos` erzeugt `dist/` inklusive `.htaccess` zum Hochladen per SFTP auf IONOS-Webspace. Dann gibt es keine automatischen Ratgeber-Beiträge ohne erneutes Hochladen.
 
