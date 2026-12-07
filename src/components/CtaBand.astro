@@ -8,11 +8,16 @@ interface Props {
   title?: string;
   em?: string;
   text?: string;
+  /** Beschriftung und Ziel des Haupt-Buttons, z. B. für Makler „Partnergespräch vereinbaren“ */
+  button?: string;
+  href?: string;
 }
 const {
-  title = 'Ihre Immobilie hat',
-  em = 'eine Bühne verdient.',
-  text = 'Schicken Sie mir Grundriss und ein paar Fotos. Sie bekommen innerhalb von 48 Stunden ein persönliches Angebot, kostenlos und unverbindlich.',
+  title = 'Ihre Immobilie verdient',
+  em = 'den besten ersten Eindruck.',
+  text = 'Schicken Sie mir Grundriss und ein paar Fotos. Innerhalb von 48 Stunden erhalten Sie ein persönliches Angebot, kostenlos und unverbindlich.',
+  button = 'Angebot anfordern',
+  href = '/kontakt',
 } = Astro.props;
 ---
 
@@ -23,11 +28,11 @@ const {
   </div>
   <div class="container-page py-[calc(var(--section)*1.2)]">
     <div class="max-w-3xl">
-      <p class="label rule text-caramel-400" data-reveal>Kostenloses Erstgespräch</p>
-      <h2 class="mt-6 text-display" data-reveal style="--d:1">{title} <em class="text-caramel-400">{em}</em></h2>
+      <p class="label rule text-mist" data-reveal>Kostenloses Erstgespräch</p>
+      <h2 class="mt-6 text-display" data-reveal style="--d:1">{title} <em class="text-paper">{em}</em></h2>
       <p class="mt-8 max-w-xl text-lead text-paper/80" data-reveal style="--d:2">{text}</p>
       <div class="mt-10 flex flex-wrap gap-3" data-reveal style="--d:3">
-        <a href="/kontakt" class="btn btn-light">Angebot anfordern <Arrow /></a>
+        <a href={href} class="btn btn-light">{button} <Arrow /></a>
         <a href={company.phoneHref} class="btn btn-ghost lining-nums tabular-nums">{company.phone}</a>
       </div>
     </div>

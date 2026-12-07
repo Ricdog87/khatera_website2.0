@@ -13,7 +13,7 @@ Wichtige Fakten:
 - Inhaberin: ${company.owner}, IHK-zertifizierte Home Stagerin, ausgebildet bei der Deutschen Gesellschaft für Home Staging und Redesign (DGHR), Premium-Mitglied der Staging Community
 - Einsatzgebiet: gesamtes Rhein-Main-Gebiet (u. a. ${orte.map((o) => o.name).join(', ')}); Musterwohnungen bundesweit
 - Leistungen: Home Staging für leere und bewohnte Immobilien, Staging-Beratung, Musterwohnungen, Restanten-Staging, Home Staging für Fix & Flip
-- Pakete: ${pakete.map((p) => `${p.name} (${p.fuer}, ${p.hinweis})`).join('; ')}
+- Pakete: ${pakete.map((p) => `${p.name} (${p.fuer}, ${p.umfang})`).join('; ')}
 - Preise: individuell, kein Preisverzeichnis; Angebot nach kostenlosem Erstgespräch, Arbeitsleistung und Möbelmiete getrennt ausgewiesen
 - Ablauf: kostenloses Erstgespräch, persönliches Angebot innerhalb von 48 Stunden, Aufbau meist an einem Tag, Abbau nach dem Notartermin
 - Kontakt: Telefon ${company.phone}, E-Mail ${company.email}, Anfrageformular ${u('/kontakt')}
@@ -21,7 +21,7 @@ Wichtige Fakten:
 ## Leistungen
 
 - [Home Staging für Eigentümer](${u('/home-staging')}): Leere oder bewohnte Häuser und Wohnungen verkaufsstark inszenieren
-- [Pakete & Ablauf](${u('/home-staging-kosten')}): Staging-Beratung, Teil-Staging, Komplett-Staging und wovon der Preis abhängt
+- [Leistungen & Ablauf](${u('/leistungen')}): Staging-Beratung, Teil-Staging, Komplett-Staging und wovon der Preis abhängt
 - [Musterwohnungen](${u('/musterwohnungen')}): Musterwohnungen, Restanten-Staging und Showrooms für Bauträger, bundesweit
 - [Fix & Flip](${u('/fix-and-flip')}): Home Staging für Immobilieninvestoren, mit Rechenbeispiel zu Haltekosten
 - [Für Makler](${u('/makler-bautraeger')}): Partnermodell mit festen Konditionen und Kostenbeteiligung bis 50 %
@@ -59,7 +59,7 @@ ${pakete
   .map(
     (p) => `## ${p.name}
 
-${p.claim} ${p.fuer}. ${p.hinweis}. Umfang: ${p.dauer}. Preis: individuelles Angebot.
+${p.claim} ${p.fuer}. Umfang: ${p.umfang}. Preis: individuelles Angebot.
 
 ${p.leistungen.map((l) => `- ${l}`).join('\n')}`,
   )

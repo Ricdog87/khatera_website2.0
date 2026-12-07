@@ -1,17 +1,17 @@
 # Übergabe: khatera-gross.de
 
-Stand: 27. November 2026 · Demo: https://khatera-relaunch.vercel.app · Repository: `Ricdog87/khatera_website2.0`, Branch `claude/eager-bardeen-5ntj1o`
+Stand: 7. Dezember 2026 · Demo: https://khatera-relaunch.vercel.app · Repository: `Ricdog87/khatera_website2.0`, Branch `claude/eager-bardeen-5ntj1o`
 
 ## 1. Was übergeben wird
 
 | Bereich | Inhalt |
 |---|---|
-| Seiten | Startseite, Home Staging, Musterwohnungen, Fix & Flip, Pakete & Ablauf, Für Makler, Projekte, Über mich, Kontakt, Ratgeber (8 Artikel), 8 Stadtseiten, Impressum, Datenschutz, 404 |
+| Seiten | Startseite, Home Staging, Musterwohnungen, Fix & Flip, Leistungen & Ablauf, Für Makler, Projekte, Über mich, Kontakt, Ratgeber (8 Artikel), 8 Stadtseiten, Impressum, Datenschutz, 404 |
 | Stadtseiten | Wiesbaden, Rheingau, Taunusstein, Mainz, Frankfurt, Darmstadt, Offenbach, Bad Homburg & Hochtaunus |
 | Einsatzgebiet | gesamtes Rhein-Main-Gebiet, Musterwohnungen bundesweit |
 | Funktionen | Paketauswahl mit Anfrageformular, Vorher/Nachher-Schieberegler (Startseite und Fix & Flip), mobile Anruf-/WhatsApp-Leiste, Google-Bewertungsbutton. Bewusst ohne Preise: jedes Angebot individuell nach Erstgespräch. |
-| Name und Logo | Die Website heißt **KG Homestaging**. Das Logo „KG \| HOMESTAGING“ ist aus den Original-Buchstaben der bisherigen Wortmarke gebaut. Inhaberin Khatera Gross steht weiter im Impressum und auf „Über mich“. |
-| Design | Farbwelt aus Khateras Präsentation: Espresso, Braun und Cognac auf warmem Creme (Farbwerte in `src/styles/global.css`), Profi-Fotos MKG |
+| Name und Logo | Die Website heißt **Khatera Gross Home Staging** (seit 3.12., „KG“ wird wegen Verwechslung mit Kommanditgesellschaft nicht verwendet). Wortmarke „KHATERA GROSS \| HOME STAGING“ aus den Original-Buchstaben, kein Monogramm. Favicon: K in Espresso. |
+| Design | Vier Farben: Espresso `#2A2420`, Creme `#F6F1EB`, Leinen `#EDE5D9`, Cognac `#9A5B3A` (nur Buttons und Links, Hover `#874C30`). Linien in Espresso mit 15 % Deckkraft, Gold nur für die Google-Sterne. Profi-Fotos MKG. |
 | Qualität | Lighthouse mobil 99–100 in Performance, Barrierefreiheit, Best Practices und SEO; 30 Seiten ohne tote Links, je eine H1, Titel und Beschreibungen in Google-Länge |
 | Datenschutz | keine Cookies, kein Tracking, Schriften und Bilder lokal, daher kein Cookie-Banner nötig |
 
@@ -37,7 +37,7 @@ Stand Meeting 11.11.: Die Website läuft künftig auf **Vercel**, die Domain wir
 
 **Vor dem Go-live zu klären**
 
-- **Domain:** Der alte Name soll vollständig weg, die Domain `khatera-gross.de` enthält ihn aber. `kg-homestaging.de` war am 11.11. frei. Bitte vor dem Druck der Werbematerialien entscheiden, welche Adresse dort steht. Bei Wechsel: `site` in `astro.config.mjs`, `company.url` und `company.email` in `src/config/site.ts` sowie `HOST` in `scripts/indexnow.mjs` anpassen, alte Domain per 301 weiterleiten.
+- **Domain:** Erledigt. `khatera-gross.de` zeigt auf Vercel und passt zum Namen „Khatera Gross Home Staging“.
 - **Formular-Schlüssel:** Auf web3forms.com mit der Geschäfts-E-Mail einen Access Key anlegen.
 
 **Stand 27.11.: Vercel ist vorbereitet, es fehlen nur noch die DNS-Einträge bei IONOS**
@@ -59,7 +59,7 @@ Danach:
 1. 5 bis 60 Minuten warten, Vercel stellt das SSL-Zertifikat automatisch aus.
 2. Testen: Startseite, `/kontakt` (Testanfrage), `/about-us` (muss auf `/ueber-mich` leiten), `www` (muss auf ohne `www` leiten).
 3. Google Search Console: Domain bestätigen, `/sitemap-index.xml` einreichen. Bing Webmaster Tools: Site importieren, danach `npm run indexnow`.
-4. Google-Unternehmensprofil: Name „KG Homestaging“, Website-Link, direkten Bewertungslink in `src/config/site.ts` als `googleReviewUrl` eintragen.
+4. Google-Unternehmensprofil: Name „Khatera Gross Home Staging“, Website-Link, direkten Bewertungslink in `src/config/site.ts` als `googleReviewUrl` eintragen.
 5. Formular: Auf web3forms.com einen Access Key anlegen und in Vercel als `PUBLIC_WEB3FORMS_KEY` (Production) hinterlegen. Bis dahin öffnet das Formular das E-Mail-Programm des Besuchers.
 6. Framer-Abo kündigen, sobald alles läuft. IONOS wird nur noch für Domain und E-Mail gebraucht.
 
@@ -73,7 +73,7 @@ Alle Inhalte, die sich ändern, liegen an wenigen Stellen. Nach jeder Änderung:
 |---|---|---|
 | Paketinhalte ändern | `src/config/site.ts` → `pakete` | `leistungen`, `hinweis` (Preise werden bewusst nicht angezeigt) |
 | Vorher/Nachher-Bilder ergänzen | `src/assets/images/vorher-nachher/` | Paar als `name-vorher.jpg` und `name-nachher.jpg` ablegen. Das erste Paar erscheint auf der Startseite, alle auf `/fix-and-flip`. Details in der `LIESMICH.md` im Ordner. |
-| Logo neu erzeugen | `scripts/logo-kg.mjs` | `node scripts/logo-kg.mjs`, danach `node scripts/og-image.mjs` für Vorschaubild und Icons |
+| Logo neu erzeugen | `scripts/logo-khatera.mjs` | `node scripts/logo-khatera.mjs`, danach `node scripts/og-image.mjs` für Vorschaubild und Icons |
 | Telefon, E-Mail, Adresse ändern | `src/config/site.ts` → `company` | Werte ersetzen, wirkt auf allen Seiten, im Impressum und in den strukturierten Daten |
 | Eine Stadtseite ergänzen | `src/config/site.ts` → `orte` | neuen Eintrag nach Vorbild anlegen, Bild in `src/pages/home-staging-[ort].astro` zuordnen |
 | FAQ ändern | `src/content/faq.ts` | Frage und Antwort; FAQ-Daten für Google aktualisieren sich automatisch |
@@ -94,7 +94,7 @@ Ausführlich in `CONTENT-TODO.md`. Die wichtigsten Punkte für mehr Anfragen:
 4. Porträt in Originalauflösung vom Fotografen
 5. LinkedIn- und Instagram-Link (werden automatisch in die strukturierten Daten übernommen)
 6. Juristische Prüfung von Impressum und Datenschutz
-7. Neuer Name: Google-Unternehmensprofil, LinkedIn, Staging-Community-Profil und Verzeichnisse auf „KG Homestaging“ umstellen. Domain-Entscheidung siehe Abschnitt 3.
+7. Name: Google-Unternehmensprofil, LinkedIn, Staging-Community-Profil und Verzeichnisse einheitlich auf „Khatera Gross Home Staging“ (nicht „KG“, Verwechslung mit Kommanditgesellschaft). Domain-Entscheidung siehe Abschnitt 3.
 
 ## 6. Nächste Ausbaustufe (optional)
 

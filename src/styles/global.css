@@ -7,18 +7,17 @@
   --color-current: currentColor;
   --color-white: #ffffff;
 
-  /* Farbwelt aus Khateras Präsentation (19.11.): Espresso, Braun und Cognac auf warmem Creme. Kein Oliv, kein Blau. */
-  --color-paper: #f6f1eb;         /* Hintergrund, warmes Creme */
-  --color-linen: #ede5d9;         /* Flächen, Karten, Beige */
-  --color-line: #ddd3c6;          /* Linien auf hell */
-  --color-caramel-400: #c9966f;   /* helles Cognac: Akzent und Labels auf dunkel (5,9:1 auf Espresso) */
-  --color-cognac-700: #874c30;    /* Labels auf hell (6,0:1) */
-  --color-cognac-600: #9a5b3a;    /* Akzent, Buttons, Farbflächen (4,8:1) */
-  --color-espresso-800: #342c28;  /* dunkle Sektionen */
-  --color-espresso-950: #2a2421;  /* Footer, Espresso */
-  --color-ink-900: #2a2420;       /* Text */
-  --color-ink-600: #62574f;       /* Sekundärtext (6,2:1) */
-  --color-mist: #c5b9ad;          /* Sekundärtext auf dunkel (8,0:1) */
+  /* Vier Farben (Briefing 3.12.): Espresso, Creme, Leinen, Cognac. Cognac ist der einzige Akzent (Buttons, Links). */
+  --color-paper: #f6f1eb;         /* Creme: Hintergrund */
+  --color-linen: #ede5d9;         /* Leinen: helle Flächen, Karten */
+  --color-ink-900: #2a2420;       /* Espresso: Text, dunkle Flächen, kursive Akzente */
+  --color-espresso-800: #2a2420;  /* dunkle Sektionen (= Espresso) */
+  --color-espresso-950: #2a2420;  /* Footer (= Espresso) */
+  --color-cognac-600: #9a5b3a;    /* Cognac: Buttons, Links (4,8:1 auf Creme) */
+  --color-cognac-700: #874c30;    /* Cognac dunkel: nur Hover */
+  --color-ink-600: #62574f;       /* Taupe: Fließtext, Labels (6,2:1 auf Creme) */
+  --color-line: #2a242026;        /* Linien: Espresso mit 15 % Deckkraft */
+  --color-mist: #f6f1ebb8;        /* Sekundärtext auf Espresso: Creme mit 72 % Deckkraft */
 
   --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
   --font-sans: var(--font-jost), "Jost", Arial, sans-serif;
@@ -85,7 +84,7 @@
 
   p { text-wrap: pretty; }
 
-  ::selection { background: var(--color-caramel-400); color: var(--color-ink-900); }
+  ::selection { background: var(--color-linen); color: var(--color-ink-900); }
 
   :focus-visible {
     outline: 2px solid var(--color-cognac-600);
@@ -150,13 +149,13 @@
   .btn:hover svg { transform: translateX(4px); }
 
   .btn-primary { background: var(--color-cognac-600); color: var(--color-paper); }
-  .btn-primary:hover { background: var(--color-espresso-800); }
+  .btn-primary:hover { background: var(--color-cognac-700); }
 
   .btn-dark { background: var(--color-ink-900); color: var(--color-paper); }
-  .btn-dark:hover { background: var(--color-cognac-600); }
+  .btn-dark:hover { background: var(--color-cognac-700); }
 
   .btn-light { background: var(--color-paper); color: var(--color-ink-900); }
-  .btn-light:hover { background: var(--color-caramel-400); }
+  .btn-light:hover { background: var(--color-linen); }
 
   .btn-ghost { border-color: currentColor; color: inherit; }
   .btn-ghost:hover { background: var(--color-ink-900); border-color: var(--color-ink-900); color: var(--color-paper); }
@@ -171,19 +170,6 @@
     transition: background-size 500ms var(--ease-expo);
   }
   .link-line:hover { background-size: 0 1px; background-position: 100% 100%; }
-
-  .kg-muster { position: relative; isolation: isolate; }
-  .kg-muster::before {
-    content: "";
-    position: absolute;
-    inset: 0;
-    z-index: -1;
-    background: var(--color-caramel-400);
-    opacity: 0.07;
-    -webkit-mask: var(--kg-kachel) 0 0 / 132px auto repeat;
-    mask: var(--kg-kachel) 0 0 / 132px auto repeat;
-    pointer-events: none;
-  }
 
   .prose-kg > * + * { margin-top: 1.25em; }
   .prose-kg h2 {
@@ -230,7 +216,7 @@
     border-bottom-color: var(--color-ink-900);
   }
   .prose-kg blockquote {
-    border-left: 1px solid var(--color-caramel-400);
+    border-left: 1px solid var(--color-line);
     padding-left: 1.5rem;
     font-family: var(--font-display);
     font-style: italic;

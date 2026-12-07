@@ -5,7 +5,6 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import MobileBar from '../components/MobileBar.astro';
 import { company, indexable, orte, pakete } from '../config/site';
-import musterKachel from '../assets/brand/muster-kachel.svg';
 
 interface Props {
   title: string;
@@ -23,7 +22,8 @@ interface Props {
 const { title, description, overlayHeader = false, ogImage = '/og.jpg', schema = [], breadcrumbs, noindex = false } = Astro.props;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 // Marken-Suffix nur, wenn der Titel dann noch in die Suchergebnisse passt (ca. 65 Zeichen)
-const fullTitle = title.includes(company.shortName) || title.length > 48 ? title : `${title} | ${company.shortName}`;
+// Marken-Suffix nur, wenn der Titel dann noch in die Suchergebnisse passt (ca. 65 Zeichen)
+const fullTitle = title.includes('Khatera Gross') || title.length + 3 + company.shortName.length > 65 ? title : `${title} | ${company.shortName}`;
 const site = Astro.site!.href.replace(/\/$/, '');
 
 const business = {
@@ -31,9 +31,9 @@ const business = {
   '@type': 'ProfessionalService',
   '@id': `${site}/#business`,
   name: company.name,
-  alternateName: 'KG Home Staging',
+  alternateName: 'Khatera Gross',
   description:
-    'KG Homestaging ist das Home-Staging-Studio von Khatera Gross im Rhein-Main-Gebiet. Es inszeniert Häuser und Wohnungen für Eigentümer, Makler und Investoren im gesamten Rhein-Main-Gebiet und richtet Musterwohnungen für Bauträger bundesweit ein.',
+    'Khatera Gross Home Staging ist das Home-Staging-Studio von Khatera Gross im Rhein-Main-Gebiet. Es richtet Häuser und Wohnungen für Eigentümer, Makler und Investoren im gesamten Rhein-Main-Gebiet und richtet Musterwohnungen für Bauträger bundesweit ein.',
   slogan: 'Räume, die verkaufen.',
   knowsAbout: ['Home Staging', 'Immobilien-Inszenierung', 'Musterwohnung', 'Restanten-Staging', 'Redesign', 'Fix and Flip', 'Immobilienverkauf'],
   inLanguage: 'de-DE',
@@ -57,7 +57,7 @@ const business = {
     itemListElement: [
       ...pakete.map((p) => ({
         '@type': 'Offer',
-        url: `${site}/home-staging-kosten`,
+        url: `${site}/leistungen`,
         itemOffered: { '@type': 'Service', name: `Home Staging: ${p.name}`, description: `${p.fuer}. ${p.leistungen.join('. ')}.`, areaServed: { '@type': 'AdministrativeArea', name: 'Rhein-Main-Gebiet' } },
       })),
       {
@@ -100,7 +100,7 @@ const allSchema = [business, website, ...(crumbSchema ? [crumbSchema] : []), ...
 ---
 
 <!doctype html>
-<html lang="de" style={`--kg-kachel:url(${musterKachel.src})`}>
+<html lang="de">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />

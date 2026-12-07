@@ -1,6 +1,6 @@
 # khatera-gross.de
 
-Relaunch der Website von KG Homestaging, Inhaberin Khatera Gross, Rhein-Main-Gebiet.
+Relaunch der Website von Khatera Gross Home Staging, Rhein-Main-Gebiet. Live unter https://khatera-gross.de (Vercel).
 
 Astro, TypeScript, Tailwind CSS. Statisch gebaut, Bilder über `astro:assets` (AVIF/WebP), Schriften selbst gehostet (Cormorant Garamond, Jost). Keine Cookies, kein Tracking. Deployment auf Vercel.
 
@@ -37,7 +37,7 @@ Voraussetzung: Node 22.22 oder neuer.
 | URL | Inhalt |
 |---|---|
 | `/` | Startseite: Hero, Zielgruppen, Pakete, Einblicke, Ablauf, Über mich, Regionen, FAQ |
-| `/home-staging-kosten` | Pakete & Ablauf, wie das individuelle Angebot entsteht, FAQ (bewusst ohne Preise) |
+| `/leistungen` | Leistungen & Ablauf, wie das individuelle Angebot entsteht, FAQ (bewusst ohne Preise). Alte Adresse `/home-staging-kosten` leitet per 301 weiter. |
 | `/home-staging-[ort]` | Stadtseiten Wiesbaden, Rheingau, Taunusstein, Mainz, Frankfurt, Darmstadt, Offenbach, Bad Homburg (Daten in `site.ts` → `orte`) |
 | `/llms.txt`, `/llms-full.txt` | Firmenprofil und alle Fakten als Klartext für KI-Assistenten |
 | `/home-staging` | Leistungsseite für Eigentümer |
@@ -58,7 +58,7 @@ Alte Framer-URLs (`/about-us`, `/blog/…`, `/project/…`) leiten per 301 weite
 | `src/config/site.ts` | Firmendaten, Pakete (ohne Preise), Extras, Stadtseiten |
 | `src/content/faq.ts` | FAQ, wird auch als FAQPage-Schema ausgegeben |
 | `src/components/` | Header, Footer, Paketkarten, Vorher/Nachher-Regler, Google-Bewertung, Ablauf, FAQ, Regionen, CTA |
-| `src/assets/brand/` | Logo „KG \| HOMESTAGING“ (Zeile und gestapelt), Monogramm und Musterkachel. Das Logo entsteht mit `node scripts/logo-kg.mjs` aus den Original-Buchstaben der Designerin. |
+| `src/assets/brand/` | Wortmarke „KHATERA GROSS \| HOME STAGING“ (eine Zeile und gestapelt). Entsteht mit `node scripts/logo-khatera.mjs` aus den Original-Buchstaben der Designerin, das Skript schreibt auch das Favicon (K in Espresso). Danach `node scripts/og-image.mjs` für Vorschaubild und Icons. |
 | `brand-originale/` | Originaldateien der Designerin (Visitenkarte, Briefumschlag, Icon in 4 Farben) und die frühere Wortmarke „Khatera Gross Home Staging“ |
 | `src/assets/images/` | Kuratierte, umbenannte Projektfotos und Porträts |
 | `scripts/screenshots.mjs` | Screenshots Desktop/Mobil: `node scripts/screenshots.mjs http://localhost:4321 / /kontakt` |
@@ -75,5 +75,5 @@ Alte Framer-URLs (`/about-us`, `/blog/…`, `/project/…`) leiten per 301 weite
 
 ```bash
 npm run build && npx serve .vercel/output/static -l 4321
-node scripts/screenshots.mjs http://localhost:4321 / /home-staging-kosten /kontakt
+node scripts/screenshots.mjs http://localhost:4321 / /leistungen /kontakt
 ```

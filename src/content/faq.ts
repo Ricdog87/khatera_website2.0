@@ -9,7 +9,7 @@ export const faqAllgemein: Frage[] = [
   {
     frage: 'Lohnt sich Home Staging wirklich?',
     antwort:
-      'In den meisten Fällen ja. Laut Deutscher Gesellschaft für Home Staging und Redesign (DGHR) verkaufen sich inszenierte Immobilien deutlich schneller und erzielen häufig einen höheren Preis. Oft wiegt schon ein geringerer Preisnachlass in der Verhandlung die Investition auf.',
+      'In den meisten Fällen ja. Eingerichtete Räume sorgen für bessere Exposéfotos, mehr Anfragen und Besichtigungen, bei denen sich Interessenten das Wohnen vorstellen können. Oft gleicht schon ein geringerer Preisnachlass in der Verhandlung die Kosten aus. Im Erstgespräch sage ich Ihnen ehrlich, ob sich Staging für Ihre Immobilie rechnet.',
   },
   {
     frage: 'Wie schnell kann es losgehen?',
@@ -29,7 +29,7 @@ export const faqAllgemein: Frage[] = [
   {
     frage: 'Wer bezahlt das Home Staging, Eigentümer oder Makler?',
     antwort:
-      'Beides ist üblich. Viele Makler bieten Home Staging als Teil ihres Vermarktungspakets an, andere teilen sich die Kosten mit dem Eigentümer. Vermarkten Sie über einen meiner Partnermakler, kann dieser bis zu 50 % der Home-Staging-Kosten übernehmen. Für Makler gibt es außerdem ein eigenes Partnermodell mit festen Konditionen.',
+      'Beides ist üblich. Viele Makler bieten Home Staging als Teil ihrer Vermarktung an, andere teilen sich die Kosten mit dem Eigentümer. Vermarkten Sie über einen meiner Partnermakler, kann dieser bis zu 50 % der Home-Staging-Kosten übernehmen. Für Makler gibt es außerdem ein eigenes Partnermodell.',
   },
   {
     frage: 'In welchen Regionen sind Sie tätig?',
@@ -48,7 +48,7 @@ export const faqKosten: Frage[] = [
   {
     frage: 'Wie lange ist die Möbelmiete im Paket enthalten?',
     antwort:
-      'Beim Teil-Staging acht Wochen, beim Komplett-Staging zwölf Wochen. Das reicht in den meisten Fällen bis zum Notartermin. Danach rechne ich fair nach angefangenen Wochen ab.',
+      'Beim Teil- und beim Komplett-Staging zwölf Wochen. Das reicht in den meisten Fällen bis zum Notartermin. Danach rechne ich fair nach angefangenen Wochen ab.',
   },
   {
     frage: 'Gibt es versteckte Kosten?',

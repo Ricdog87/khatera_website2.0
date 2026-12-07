@@ -1,7 +1,7 @@
 ---
 // Pakete untereinander, klappen beim Überfahren (Desktop) bzw. Antippen (Touch) auf. Ohne JS ist alles offen.
 import Arrow from './Arrow.astro';
-import { pakete, partnerHinweis } from '../config/site';
+import { angebotHinweis, pakete, partnerHinweis } from '../config/site';
 
 const startOffen = pakete.findIndex((p) => p.highlight);
 ---
@@ -11,11 +11,11 @@ const startOffen = pakete.findIndex((p) => p.highlight);
     <article class="paket border-b border-ink-900/20" data-open={i === startOffen ? 'true' : 'false'} data-reveal style={`--d:${i}`}>
       <h3>
         <button type="button" class="paket-kopf grid w-full cursor-pointer grid-cols-[auto_1fr_auto] items-center gap-x-5 gap-y-1 py-7 text-left md:grid-cols-[4rem_1.4fr_1fr_auto] md:gap-x-8 md:py-9" aria-expanded={i === startOffen ? 'true' : 'false'} aria-controls={`paket-${p.id}`}>
-          <span class="font-display text-[1.75rem] leading-none text-cognac-600 italic lining-nums md:text-[2.25rem]">0{i + 1}</span>
+          <span class="font-display text-[1.75rem] leading-none text-ink-600 italic lining-nums md:text-[2.25rem]">0{i + 1}</span>
           <span class="min-w-0">
             <span class="flex flex-wrap items-center gap-x-3 gap-y-1">
               <span class="font-display text-[2rem] leading-tight md:text-[2.75rem]">{p.name}</span>
-              {p.highlight && <span class="label rounded-full bg-caramel-400/45 px-3 py-1 text-[0.625rem] text-ink-900">Am häufigsten gebucht</span>}
+              {p.highlight && <span class="label rounded-full border border-ink-900/25 bg-paper px-3 py-1 text-[0.625rem] text-ink-900">Am häufigsten gebucht</span>}
             </span>
             <span class="mt-1 block font-display text-[1.25rem] leading-snug text-ink-600 italic">{p.claim}</span>
           </span>
@@ -32,19 +32,15 @@ const startOffen = pakete.findIndex((p) => p.highlight);
             <ul class="space-y-3 md:col-start-2">
               {p.leistungen.map((l) => (
                 <li class="flex gap-3">
-                  <svg class="mt-[0.5em] h-3 w-3 shrink-0 text-cognac-600" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6.5 4.5 10 11 2" fill="none" stroke="currentColor" stroke-width="1.2" /></svg>
+                  <svg class="mt-[0.5em] h-3 w-3 shrink-0 text-ink-900" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6.5 4.5 10 11 2" fill="none" stroke="currentColor" stroke-width="1.2" /></svg>
                   <span>{l}</span>
                 </li>
               ))}
             </ul>
             <div class="flex flex-col gap-5">
-              <dl class="grid grid-cols-2 gap-4 text-small">
-                <div><dt class="label text-cognac-700">Umfang</dt><dd class="mt-1">{p.dauer}</dd></div>
-                <div><dt class="label text-cognac-700">Angebot</dt><dd class="mt-1">{p.hinweis}, individuell nach Erstgespräch</dd></div>
+              <dl class="text-small">
+                <dt class="label text-ink-600">Umfang</dt><dd class="mt-1">{p.umfang}</dd>
               </dl>
-              {p.id !== 'beratung' && (
-                <p class="border-l-2 border-caramel-400 pl-4 text-small text-ink-600"><strong class="font-medium text-ink-900">{partnerHinweis.titel}:</strong> {partnerHinweis.text}</p>
-              )}
               <a href={`/kontakt?paket=${p.id}`} class="btn btn-primary self-start">{p.name} anfragen <Arrow /></a>
             </div>
           </div>
@@ -52,6 +48,10 @@ const startOffen = pakete.findIndex((p) => p.highlight);
       </div>
     </article>
   ))}
+  <div class="grid gap-6 pt-10 text-small md:grid-cols-[4rem_1.4fr_1fr] md:gap-x-8" data-reveal>
+    <p class="text-ink-900 md:col-start-2">{angebotHinweis}</p>
+    <p class="border-l border-line pl-4 text-ink-600"><strong class="font-medium text-ink-900">{partnerHinweis.titel}:</strong> {partnerHinweis.text}</p>
+  </div>
 </div>
 
 <style>

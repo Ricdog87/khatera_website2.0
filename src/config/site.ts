@@ -5,10 +5,9 @@
  */
 
 export const company = {
-  // Markenname seit 11.11.: KG Homestaging. Der frühere Firmenname wird nirgends mehr genannt.
-  // Inhaberin bleibt Khatera Gross (Impressum, Über mich, Autorin).
-  name: 'KG Homestaging',
-  shortName: 'KG Homestaging',
+  // Markenname seit 3.12.: Khatera Gross Home Staging. „KG“ wird nicht mehr verwendet (Verwechslung mit Kommanditgesellschaft).
+  name: 'Khatera Gross Home Staging',
+  shortName: 'Khatera Gross Home Staging',
   owner: 'Khatera Gross',
   street: 'Im Biengarten 21',
   zip: '65232',
@@ -26,19 +25,19 @@ export const company = {
   url: 'https://khatera-gross.de',
   // TODO: Direkten Bewertungslink aus dem Google-Unternehmensprofil eintragen (Profil > Rezensionen anfordern).
   // Bis dahin führt der Link auf die Google-Suche nach dem Profil.
-  googleReviewUrl: 'https://www.google.com/maps/search/?api=1&query=KG+Homestaging+Home+Staging+Rhein-Main',
+  googleReviewUrl: 'https://www.google.com/maps/search/?api=1&query=Khatera+Gross+Home+Staging',
 } as const;
 
 export const indexable = import.meta.env.PUBLIC_INDEXABLE === 'true';
 export const web3formsKey: string = import.meta.env.PUBLIC_WEB3FORMS_KEY ?? '';
 
-// Reihenfolge abgestimmt im Meeting 21.10.: Home Staging an zweiter Stelle, dann Musterwohnungen, Fix & Flip, Pakete
+// Reihenfolge abgestimmt im Meeting 21.10.: Home Staging an zweiter Stelle, dann Musterwohnungen, Fix & Flip, Leistungen
 export const navigation = [
   { label: 'Startseite', href: '/' },
   { label: 'Home Staging', href: '/home-staging' },
   { label: 'Musterwohnungen', href: '/musterwohnungen' },
   { label: 'Fix & Flip', href: '/fix-and-flip' },
-  { label: 'Pakete', href: '/home-staging-kosten' },
+  { label: 'Leistungen', href: '/leistungen' },
   { label: 'Projekte', href: '/projekte' },
   { label: 'Über mich', href: '/ueber-mich' },
   { label: 'Ratgeber', href: '/ratgeber' },
@@ -48,7 +47,7 @@ export const navigation = [
 export const facts = [
   { value: '3', unit: '+', label: 'Jahre in der Immobilienbranche' },
   { value: '50', unit: '+', label: 'Kunden im Rhein-Main-Gebiet' },
-  { value: '250', unit: '+', label: 'Kolleg:innen im Netzwerk der Staging Community' },
+  { value: '250', unit: '+', label: 'Kolleginnen und Kollegen im Netzwerk der Staging Community' },
 ];
 
 export type Paket = {
@@ -56,10 +55,9 @@ export type Paket = {
   name: string;
   claim: string;
   fuer: string;
-  /** Kurzer Hinweis zum Umfang. Bewusst ohne Preise: Angebote entstehen individuell im Gespräch (Abstimmung 02.11.). */
-  hinweis: string;
   leistungen: string[];
-  dauer: string;
+  /** Umfang inkl. Möbelmiete. Bewusst ohne Preise: Angebote entstehen individuell im Gespräch. */
+  umfang: string;
   highlight?: boolean;
 };
 
@@ -68,10 +66,9 @@ export const pakete: Paket[] = [
   {
     id: 'beratung',
     name: 'Staging-Beratung',
-    claim: 'Ihr Zuhause, verkaufsbereit gemacht.',
+    claim: 'Ihr Zuhause, bereit für den Verkauf.',
     fuer: 'Für bewohnte Immobilien',
-    hinweis: 'Ein Termin vor Ort',
-    dauer: '2 Stunden vor Ort',
+    umfang: '2 Stunden vor Ort',
     leistungen: [
       'Begehung Raum für Raum mit klarer Prioritätenliste',
       'Konkrete To-dos: entrümpeln, umstellen, neutralisieren',
@@ -82,44 +79,45 @@ export const pakete: Paket[] = [
   {
     id: 'teil',
     name: 'Teil-Staging',
-    claim: 'Die Räume, die verkaufen.',
+    claim: 'Die wichtigsten Räume, perfekt in Szene gesetzt.',
     fuer: 'Für leere Wohnungen bis ca. 80 m²',
-    hinweis: 'Möbelmiete für 8 Wochen inklusive',
-    dauer: 'Wohnen, Essen, Schlafen',
+    umfang: 'Wohnen, Essen, Schlafen · Möbelmiete 12 Wochen inklusive',
     leistungen: [
-      'Konzept passend zur Zielgruppe Ihrer Immobilie',
+      'Konzept passend zur Käufergruppe Ihrer Immobilie',
       'Möbel, Textilien, Leuchten, Kunst und Deko für bis zu 3 Räume',
       'Anlieferung, Aufbau und Styling an einem Tag',
-      'Abbau und Abholung nach dem Verkauf',
+      'Abbau und Abholung nach dem Notartermin',
     ],
   },
   {
     id: 'komplett',
     name: 'Komplett-Staging',
-    claim: 'Die ganze Bühne für Ihre Immobilie.',
+    claim: 'Ein stimmiges Gesamtbild für Ihre Immobilie.',
     fuer: 'Für Häuser, große Wohnungen und Premiumobjekte',
-    hinweis: 'Möbelmiete für 12 Wochen inklusive',
-    dauer: 'Alle Wohnräume, Flur und Bad',
+    umfang: 'Alle Wohnräume, Flur und Bad · Möbelmiete 12 Wochen inklusive',
     highlight: true,
     leistungen: [
       'Vermarktungsanalyse mit Makler oder Eigentümer',
       'Individuelles Einrichtungskonzept für jeden Raum',
       'Hochwertige Möbel, Teppiche, Kunst und Lichtkonzept',
       'Aufbau, Styling und Begleitung des Fototermins',
-      'Abbau innerhalb von zwei Wochen nach Notartermin',
+      'Abbau innerhalb von zwei Wochen nach dem Notartermin',
     ],
   },
 ];
 
-/** Hinweis aus dem Meeting 21.10.: dezent in der Paketübersicht, nicht prominent auf der Startseite */
+/** Steht einmal unter allen drei Leistungen (Briefing 3.12.) */
+export const angebotHinweis = 'Ihr Angebot erhalten Sie innerhalb von 48 Stunden nach dem Erstgespräch, persönlich und transparent.';
 export const partnerHinweis = {
   titel: 'Partner-Vorteil',
-  text: 'Vermarkten Sie Ihre Immobilie über einen meiner Partnermakler, kann dieser bis zu 50 % der Home-Staging-Kosten übernehmen. Fragen Sie mich gern nach den Konditionen.',
+  text: 'Vermarkten Sie Ihre Immobilie über einen meiner Partnermakler, kann dieser bis zu 50 % der Home-Staging-Kosten übernehmen. Fragen Sie mich gern, welche Makler dazugehören.',
 };
+/** Referenz, nur dezent: Kurz erklärt (Startseite), Seite Für Makler, Footer */
+export const kooperation = 'Evernest Wiesbaden';
 
 export const extras = [
   { name: 'Moodboard & Einrichtungsplan', text: 'Farbwelt, Materialien und Möblierungsplan, schon vor Fertigstellung der Immobilie.' },
-  { name: 'Immobilienfotografie', text: 'Profi-Fotos direkt nach dem Styling, über Partnerfotografen.' },
+  { name: 'Immobilienfotografie', text: 'Profi-Fotos direkt nach dem Styling, durch meine Partnerfotografen.' },
   { name: 'Verlängerung der Möbelmiete', text: 'Fair nach Wochen abgerechnet, ohne Kündigungsfrist.' },
   { name: 'Handwerker-Koordination', text: 'Maler, Reinigung, kleine Reparaturen aus meinem Netzwerk.' },
 ];

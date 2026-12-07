@@ -7,6 +7,7 @@ import SectionHead from '../components/SectionHead.astro';
 import Faq from '../components/Faq.astro';
 import CtaBand from '../components/CtaBand.astro';
 import { faqSchema, type Frage } from '../content/faq';
+import { kooperation } from '../config/site';
 import wohnEss from '../assets/images/haus-fernblick/home-staging-offener-wohn-essbereich.jpg';
 import esstisch from '../assets/images/haus-fernblick/detail-esstisch.jpg';
 
@@ -17,7 +18,7 @@ const vorteile = [
 ];
 
 const partner = [
-  'Feste Partnerkonditionen für alle Pakete',
+  'Feste Partnerkonditionen für alle Leistungen',
   'Kostenbeteiligung möglich: Partner können bis zu 50 % der Staging-Kosten für ihre Eigentümer übernehmen',
   'Priorisierte Termine, auch kurzfristig vor dem Fototermin',
   'Ein Ansprechpartner, ein Ablauf, kein Abstimmungsaufwand',
@@ -43,9 +44,9 @@ const og = await ogBild(wohnEss);
   <section class="pt-10 pb-[var(--section)] md:pt-16">
     <div class="container-page grid gap-14 lg:grid-cols-12 lg:items-end">
       <div class="lg:col-span-7">
-        <p class="label rule text-cognac-700" data-reveal>Für Makler</p>
-        <h1 class="mt-6 text-display" data-reveal style="--d:1">Ihr Vertrieb verdient <em class="text-cognac-600">eine Bühne.</em></h1>
-        <p class="mt-10 max-w-2xl text-lead text-ink-600" data-reveal style="--d:2">Ich bin Ihre feste Staging-Partnerin im Rhein-Main-Gebiet. Für Makler, die mehr Mandate gewinnen, bessere Exposés liefern und schneller abschließen wollen.</p>
+        <p class="label rule text-ink-600" data-reveal>Für Makler</p>
+        <h1 class="mt-6 text-display" data-reveal style="--d:1">Ihre feste Staging-Partnerin <em class="text-ink-900">im Rhein-Main-Gebiet.</em></h1>
+        <p class="mt-10 max-w-2xl text-lead text-ink-600" data-reveal style="--d:2">Für Makler, die mehr Aufträge gewinnen, bessere Exposés liefern und schneller abschließen wollen.</p>
         <div class="mt-10 flex flex-wrap gap-3" data-reveal style="--d:3">
           <a href="/kontakt?paket=makler" class="btn btn-primary">Partnergespräch vereinbaren <Arrow /></a>
           <a href="/musterwohnungen" class="btn btn-ghost">Für Bauträger</a>
@@ -65,17 +66,25 @@ const og = await ogBild(wohnEss);
       <div class="mt-14 grid gap-px border border-ink-900/10 bg-ink-900/10 md:grid-cols-3">
         {vorteile.map((v, i) => (
           <div class="bg-linen p-8 md:p-10" data-reveal style={`--d:${i}`}>
-            <p class="font-display text-[3rem] leading-none text-cognac-700 italic lining-nums">0{i + 1}</p>
+            <p class="font-display text-[3rem] leading-none text-ink-600 italic lining-nums">0{i + 1}</p>
             <h3 class="mt-6 text-title">{v.titel}</h3>
             <p class="mt-4 text-ink-600">{v.text}</p>
           </div>
         ))}
       </div>
 
+      <div class="mt-16 grid gap-6 border-t border-line pt-10 lg:grid-cols-12" data-reveal>
+        <p class="label text-ink-600 lg:col-span-4">Referenz</p>
+        <div class="lg:col-span-8">
+          <h3 class="text-title">In Kooperation mit {kooperation}</h3>
+          <p class="mt-4 max-w-2xl text-ink-600">Mit {kooperation} arbeite ich bereits als feste Staging-Partnerin zusammen. Die Abläufe sind eingespielt: Objekt melden, Angebot in 48 Stunden, Aufbau meist an einem Tag. Genau so arbeite ich auch mit Ihnen.</p>
+        </div>
+      </div>
+
       <div class="on-dark mt-16 grid gap-10 bg-espresso-800 p-8 text-paper md:p-14 lg:grid-cols-12">
         <div class="lg:col-span-5">
-          <p class="label text-caramel-400">Partnermodell</p>
-          <h3 class="mt-4 text-headline">Ein Anruf. <em class="text-caramel-400">Alles erledigt.</em></h3>
+          <p class="label text-mist">Partnermodell</p>
+          <h3 class="mt-4 text-headline">Ein Anruf. <em class="text-paper">Alles erledigt.</em></h3>
           <div class="mt-10 hidden overflow-hidden lg:block">
             <Photo src={esstisch} alt="Detail: gedeckter Esstisch mit Vase und Kerze" widths={[480, 768, 1080]} sizes="35vw" class="aspect-[4/3] w-full object-cover" />
           </div>
@@ -83,16 +92,24 @@ const og = await ogBild(wohnEss);
         <ul class="space-y-4 lg:col-span-6 lg:col-start-7">
           {partner.map((p) => (
             <li class="flex gap-4 border-b border-white/15 pb-4">
-              <svg class="mt-[0.45em] h-3 w-3 shrink-0 text-caramel-400" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6.5 4.5 10 11 2" fill="none" stroke="currentColor" stroke-width="1.2" /></svg>
+              <svg class="mt-[0.45em] h-3 w-3 shrink-0 text-paper" viewBox="0 0 12 12" aria-hidden="true"><path d="M1 6.5 4.5 10 11 2" fill="none" stroke="currentColor" stroke-width="1.2" /></svg>
               <span>{p}</span>
             </li>
           ))}
           <li class="pt-4"><a href="/kontakt?paket=makler" class="btn btn-light">Konditionen anfragen <Arrow /></a></li>
         </ul>
       </div>
+
+      <div class="mt-16 grid gap-6 border-t border-line pt-10 lg:grid-cols-12" data-reveal>
+        <p class="label text-ink-600 lg:col-span-4">Kundenschutz</p>
+        <div class="lg:col-span-8">
+          <h3 class="text-title">Ihre Eigentümer bleiben Ihre Kunden.</h3>
+          <p class="mt-4 max-w-2xl text-ink-600">Bei Objekten meiner Partnermakler trete ich ausschließlich als Home Stagerin auf. Ich spreche Ihre Eigentümer nicht als Maklerin an und übernehme keine Verkaufsaufträge aus Ihren Kontakten.</p>
+        </div>
+      </div>
     </div>
   </section>
 
   <Faq fragen={fragen} title="Fragen von" em="Maklern." />
-  <CtaBand title="Lassen Sie uns" em="gemeinsam verkaufen." text="Ein kurzes Gespräch genügt, um zu sehen, ob wir zusammenpassen. Ich freue mich auf Ihren Anruf." />
+  <CtaBand title="Lassen Sie uns" em="gemeinsam verkaufen." text="Ein kurzes Gespräch genügt, um zu sehen, ob wir zusammenpassen. Ich freue mich auf Ihren Anruf." button="Partnergespräch vereinbaren" href="/kontakt?paket=makler" />
 </Base>

@@ -12,7 +12,7 @@ import CtaBand from '../components/CtaBand.astro';
 import GoogleBewertung from '../components/GoogleBewertung.astro';
 import VorherNachher from '../components/VorherNachher.astro';
 import { vorherNachherPaare } from '../lib/vorherNachher';
-import { extras, facts } from '../config/site';
+import { extras, facts, kooperation } from '../config/site';
 import { faqAllgemein, faqSchema } from '../content/faq';
 
 import hero from '../assets/images/haus-fernblick/detail-wohnbereich-pflanze.jpg';
@@ -26,7 +26,7 @@ import detail from '../assets/images/haus-fernblick/detail-kissen-kerzen.jpg';
 const zielgruppen = [
   {
     titel: 'Eigentümer',
-    text: 'Sie verkaufen Ihr Haus oder Ihre Wohnung und wollen keinen Euro verschenken. Ich mache aus leeren oder vollgestellten Räumen ein Zuhause, in das sich Käufer verlieben.',
+    text: 'Sie verkaufen Ihr Haus oder Ihre Wohnung und wollen keinen Euro verschenken. Ich mache aus leeren oder vollgestellten Räumen ein Zuhause, das Käufer sofort anspricht.',
     link: '/home-staging',
     cta: 'Home Staging',
   },
@@ -38,13 +38,13 @@ const zielgruppen = [
   },
   {
     titel: 'Bauträger',
-    text: 'Musterwohnungen und Restanten, die Grundrisse verständlich machen. Real eingerichtet und abgestimmt auf Ihre Vertriebsphase.',
+    text: 'Musterwohnungen, die Grundrisse greifbar machen. Real eingerichtet und abgestimmt auf Ihre Vertriebsphase.',
     link: '/musterwohnungen',
     cta: 'Musterwohnungen',
   },
   {
     titel: 'Investoren',
-    text: 'Fix & Flip: Saniert, aber leer? Ich mache Ihr Objekt in wenigen Tagen verkaufsfertig, damit das Kapital schnell wieder frei wird.',
+    text: 'Saniert, aber leer? Ich mache Ihr Objekt in wenigen Tagen verkaufsfertig, damit Ihr Kapital schnell wieder frei wird.',
     link: '/fix-and-flip',
     cta: 'Fix & Flip',
   },
@@ -53,52 +53,47 @@ const paar = vorherNachherPaare()[0];
 ---
 
 <Base
-  title="Home Staging Rhein-Main, Wiesbaden & Frankfurt | KG Homestaging"
-  description="Home Staging im Rhein-Main-Gebiet: KG Homestaging inszeniert Häuser und Wohnungen für schnellere Verkäufe. Individuelle Angebote, Musterwohnungen bundesweit."
+  title="Home Staging Rhein-Main | Khatera Gross Home Staging"
+  description="Home Staging im Rhein-Main-Gebiet: Khatera Gross Home Staging inszeniert Häuser und Wohnungen für schnellere Verkäufe. Individuelle Angebote, Musterwohnungen bundesweit."
   overlayHeader
   schema={[faqSchema(faqAllgemein)]}
 >
   <!-- Hero -->
   <section class="on-dark relative isolate flex min-h-[100svh] flex-col justify-end overflow-hidden bg-ink-900 text-paper">
     <div class="absolute inset-0 -z-10 overflow-hidden" data-parallax-frame>
-      <Photo src={hero} alt="Von KG Homestaging inszenierter Wohnbereich: Pflanze im Korb auf einem Regal, dahinter Sofa, Sessel und Fenster ins Grüne" widths={[768, 1080, 1440, 1920, 2600]} sizes="100vw" loading="eager" fetchpriority="high" class="hero-img h-full w-full object-cover object-[82%_50%] md:object-[60%_50%]" data-parallax="0.1" />
+      <Photo src={hero} alt="Von Khatera Gross Home Staging inszenierter Wohnbereich: Pflanze im Korb auf einem Regal, dahinter Sofa, Sessel und Fenster ins Grüne" widths={[768, 1080, 1440, 1920, 2600]} sizes="100vw" loading="eager" fetchpriority="high" class="hero-img h-full w-full object-cover object-[82%_50%] md:object-[60%_50%]" data-parallax="0.1" />
       <div class="absolute inset-0 bg-[linear-gradient(180deg,rgb(42_36_33/0.5)_0%,rgb(42_36_33/0.05)_28%,rgb(42_36_33/0.18)_55%,rgb(42_36_33/0.82)_100%)]"></div>
       <div class="absolute inset-0 bg-[linear-gradient(90deg,rgb(42_36_33/0.6)_0%,rgb(42_36_33/0.18)_50%,transparent_78%)]"></div>
     </div>
 
     <div class="container-page pt-[calc(var(--header-h)+3rem)] pb-10 md:pb-14">
       <p class="label rule text-paper/85" data-reveal>Home Staging · Rhein-Main-Gebiet · Musterwohnungen bundesweit</p>
-      <h1 class="mt-6 max-w-[14ch] text-hero" data-reveal style="--d:1">Räume, die <em class="text-caramel-400">verkaufen.</em></h1>
+      <h1 class="mt-6 max-w-[14ch] text-hero" data-reveal style="--d:1">Räume, die <em class="text-paper">verkaufen.</em></h1>
       <div class="mt-8 grid gap-8 md:grid-cols-12 md:items-end">
         <p class="max-w-xl text-lead text-paper/85 md:col-span-6" data-reveal style="--d:2">
-          Ich inszeniere Häuser und Wohnungen so, dass Käufer sich sofort zu Hause fühlen. Für schnellere Verkäufe, stärkere Exposés und bessere Preise.
+          Ich richte Häuser und Wohnungen so ein, dass Käufer sich sofort zu Hause fühlen. Für stärkere Exposés, schnellere Verkäufe und bessere Preise.
         </p>
         <div class="flex flex-col gap-4 md:col-span-6 md:items-end" data-reveal style="--d:3">
           <div class="flex flex-wrap gap-3 md:justify-end">
-            <a href="/home-staging-kosten" class="btn btn-light">Pakete ansehen <Arrow /></a>
+            <a href="/leistungen" class="btn btn-light">Leistungen ansehen <Arrow /></a>
             <a href="/projekte" class="btn btn-ghost">Projekte ansehen</a>
           </div>
           <GoogleBewertung variant="button" ton="dunkel" />
         </div>
       </div>
-      <ul class="mt-12 grid grid-cols-2 gap-x-6 gap-y-3 border-t border-white/20 pt-6 text-small text-paper/80 md:mt-16 md:grid-cols-4" data-reveal style="--d:4">
-        <li><span class="text-caramel-400">✦</span> Persönliches Angebot in 48 Stunden</li>
-        <li><span class="text-caramel-400">✦</span> Aufbau meist an einem Tag</li>
-        <li><span class="text-caramel-400">✦</span> Abbau nach dem Notartermin</li>
-        <li><span class="text-caramel-400">✦</span> IHK-zertifiziert, ausgebildet bei der DGHR</li>
-      </ul>
+      <p class="mt-12 border-t border-paper/20 pt-6 text-small text-paper/85 md:mt-16" data-reveal style="--d:4">IHK-zertifiziert · Ausgebildet bei der DGHR · Premium-Mitglied der Staging Community</p>
     </div>
   </section>
 
   <Kurzantwort
     class="mt-[calc(var(--section)*0.7)]"
-    frage="Was macht KG Homestaging?"
-    antwort="KG Homestaging bereitet Häuser und Wohnungen im gesamten Rhein-Main-Gebiet für den Verkauf vor: mit Möbeln, Licht, Textilien und Kunst, abgestimmt auf die wahrscheinlichste Käufergruppe. Das Ziel sind stärkere Exposéfotos, mehr Anfragen, ein schnellerer Verkauf und weniger Preisnachlass. Eigentümer, Makler und Investoren erhalten nach einem kostenlosen Erstgespräch ein individuelles Angebot, Bauträger Musterwohnungen bundesweit."
+    frage="Was macht Khatera Gross Home Staging?"
+    antwort="Khatera Gross Home Staging bereitet Häuser und Wohnungen im gesamten Rhein-Main-Gebiet für den Verkauf vor: mit Möbeln, Licht, Textilien und Kunst, abgestimmt auf die wahrscheinlichste Käufergruppe. Das Ziel sind stärkere Exposéfotos, mehr Anfragen, ein schnellerer Verkauf und weniger Preisnachlass. Eigentümer, Makler und Investoren erhalten nach einem kostenlosen Erstgespräch ein individuelles Angebot, Bauträger Musterwohnungen bundesweit."
     fakten={[
       { label: 'Einsatzgebiet', wert: 'Rhein-Main, Musterwohnungen bundesweit' },
       { label: 'Qualifikation', wert: 'IHK-zertifiziert, DGHR' },
-      { label: 'Angebot', wert: 'individuell nach Erstgespräch' },
-      { label: 'Zielgruppen', wert: 'Eigentümer, Makler, Bauträger' },
+      { label: 'Kooperation', wert: kooperation },
+      { label: 'Zielgruppen', wert: 'Eigentümer, Makler, Bauträger, Investoren' },
     ]}
   />
 
@@ -107,8 +102,8 @@ const paar = vorherNachherPaare()[0];
     <section class="section bg-linen" id="vorher-nachher">
       <div class="container-page grid gap-12 lg:grid-cols-12 lg:items-center lg:gap-10">
         <div class="lg:col-span-4">
-          <p class="label rule text-cognac-700" data-reveal>Leer oder eingerichtet</p>
-          <h2 class="mt-6 text-headline" data-reveal style="--d:1">Derselbe Raum. <em class="block text-cognac-600">Ein anderes Gefühl.</em></h2>
+          <p class="label rule text-ink-600" data-reveal>Leer oder eingerichtet</p>
+          <h2 class="mt-6 text-headline" data-reveal style="--d:1">Derselbe Raum. <em class="block text-ink-900">Ein anderes Gefühl.</em></h2>
           <p class="mt-8 text-lead text-ink-600" data-reveal style="--d:2">Ziehen Sie den Regler und sehen Sie, was Home Staging mit einem leeren Raum macht. Käufer sehen nicht mehr vier Wände, sondern ihr künftiges Zuhause.</p>
           <div class="mt-10 flex flex-wrap gap-4" data-reveal style="--d:3">
             <a href="/kontakt" class="btn btn-primary">Immobilie anfragen <Arrow /></a>
@@ -126,14 +121,14 @@ const paar = vorherNachherPaare()[0];
   <section class="section">
     <div class="container-page grid gap-14 lg:grid-cols-12 lg:items-center">
       <div class="lg:col-span-7">
-        <p class="label rule text-cognac-700" data-reveal>Warum Home Staging</p>
+        <p class="label rule text-ink-600" data-reveal>Warum Home Staging</p>
         <p class="mt-8 font-display text-[clamp(1.875rem,1.3rem+2.4vw,3.5rem)] leading-[1.12] tracking-[-0.01em]" data-reveal style="--d:1">
-          Käufer entscheiden in Sekunden, nicht in Quadratmetern. Leere Räume wirken kleiner, kälter und schwer vorstellbar. <em class="text-cognac-600">Ich gebe ihnen ein Gefühl von Zuhause</em> &mdash; schon auf dem ersten Foto im Exposé.
+          Käufer entscheiden in Sekunden, nicht in Quadratmetern. Leere Räume wirken kleiner, kälter und schwer vorstellbar. <em class="text-ink-900">Eingerichtete Räume zeigen, wie sich das Leben dort anfühlt,</em> schon auf dem ersten Foto im Exposé.
         </p>
         <div class="mt-12 grid gap-8 border-t border-line pt-10 sm:grid-cols-3">
           {facts.map((f, i) => (
             <div data-reveal style={`--d:${i}`}>
-              <p class="font-display text-[3.5rem] leading-none text-cognac-600 lining-nums"><span data-count={f.value}>{f.value}</span>{f.unit}</p>
+              <p class="font-display text-[3.5rem] leading-none text-ink-900 lining-nums"><span data-count={f.value}>{f.value}</span>{f.unit}</p>
               <p class="mt-3 text-small text-ink-600">{f.label}</p>
             </div>
           ))}
@@ -157,7 +152,7 @@ const paar = vorherNachherPaare()[0];
       <div class="grid gap-px border border-line bg-line md:grid-cols-2 xl:grid-cols-4">
         {zielgruppen.map((z, i) => (
           <a href={z.link} class="group flex flex-col bg-paper p-8 transition-colors duration-500 hover:bg-linen md:p-10" data-reveal style={`--d:${i}`}>
-            <p class="label text-cognac-700">Für</p>
+            <p class="label text-ink-600">Für</p>
             <h2 class="mt-3 text-headline">{z.titel}</h2>
             <p class="mt-6 flex-1 text-ink-600">{z.text}</p>
             <span class="label mt-10 inline-flex items-center gap-3 text-ink-900">{z.cta} <Arrow class="h-3 w-4 transition-transform duration-500 group-hover:translate-x-1" /></span>
@@ -167,12 +162,12 @@ const paar = vorherNachherPaare()[0];
     </div>
   </section>
 
-  <!-- Pakete -->
-  <section class="section kg-muster bg-linen" id="leistungen">
+  <!-- Leistungen -->
+  <section class="section bg-linen" id="leistungen">
     <div class="container-page">
       <div class="grid gap-8 lg:grid-cols-12 lg:items-end">
-        <SectionHead class="lg:col-span-7" label="Pakete" title="Drei Pakete." em="Ein persönliches Angebot." />
-        <p class="text-lead text-ink-600 lg:col-span-4 lg:col-start-9" data-reveal>Den Preis besprechen wir persönlich: Jede Immobilie ist anders, deshalb erhalten Sie nach dem Erstgespräch ein individuelles Angebot.</p>
+        <SectionHead class="lg:col-span-7" label="Leistungen" title="Drei Leistungen." em="Ein persönliches Angebot." />
+        <p class="text-lead text-ink-600 lg:col-span-4 lg:col-start-9" data-reveal>Jede Immobilie ist anders. Deshalb erhalten Sie nach einem kostenlosen Erstgespräch ein Angebot, das genau zu Ihrem Objekt passt.</p>
       </div>
       <div class="mt-16 md:mt-20">
         <Pakete />
@@ -180,13 +175,13 @@ const paar = vorherNachherPaare()[0];
       <div class="mt-16 grid gap-8 border-t border-ink-900/15 pt-10 md:grid-cols-2 xl:grid-cols-4">
         {extras.map((e, i) => (
           <div data-reveal style={`--d:${i}`}>
-            <p class="label text-cognac-700">Extra</p>
+            <p class="label text-ink-600">Extra</p>
             <h3 class="mt-3 font-display text-[1.625rem] leading-tight">{e.name}</h3>
             <p class="mt-2 text-small text-ink-600">{e.text}</p>
           </div>
         ))}
       </div>
-      <p class="mt-12" data-reveal><a href="/home-staging-kosten" class="label link-line text-ink-900">Alle Details zu Paketen und Ablauf</a></p>
+      <p class="mt-12" data-reveal><a href="/leistungen" class="label link-line text-ink-900">Alle Details zu Leistungen und Ablauf</a></p>
     </div>
   </section>
 
@@ -219,11 +214,11 @@ const paar = vorherNachherPaare()[0];
     </div>
   </section>
 
-  <!-- Leitsatz aus Khateras Präsentation, Farbfläche in Cognac -->
-  <section class="bg-cognac-600 text-paper">
+  <!-- Leitsatz aus Khateras Präsentation, Espresso-Fläche -->
+  <section class="bg-ink-900 text-paper">
     <div class="container-page py-[calc(var(--section)*0.85)]">
       <p class="max-w-[22ch] font-display text-[clamp(2.25rem,1.4rem+3.6vw,4.75rem)] leading-[1.06] tracking-[-0.01em]" data-reveal>Käufer entscheiden mit dem Bauch und begründen mit dem Kopf.</p>
-      <p class="mt-6 text-lead text-paper/90" data-reveal style="--d:1">Home Staging schafft genau dieses Bauchgefühl.</p>
+      <p class="mt-6 text-lead text-mist" data-reveal style="--d:1">Home Staging schafft genau dieses Bauchgefühl.</p>
     </div>
   </section>
 
@@ -238,11 +233,11 @@ const paar = vorherNachherPaare()[0];
         </div>
       </div>
       <div class="lg:col-span-6 lg:col-start-7">
-        <SectionHead label="Über mich" title="Mit Leidenschaft inszeniert," em="mit Liebe zum Detail." />
+        <SectionHead label="Über mich" title="Ich richte ein –" em="für Ihre Käufer, nicht für mich." />
         <div class="mt-8 space-y-5 text-ink-600" data-reveal style="--d:2">
-          <p>Ich bin Khatera Gross, Gründerin von KG Homestaging im Rhein-Main-Gebiet. Meine Leidenschaft für Immobilien begann 2022 mit unserem eigenen Hauskauf. Seit 2023 arbeite ich fest in der Immobilienbranche und weiß aus erster Hand, worauf Kaufinteressenten wirklich achten.</p>
-          <p>Beim Home Staging tritt mein eigener Geschmack bewusst in den Hintergrund. Was zählt, ist der Moment, in dem Interessenten die Tür öffnen und sich sofort vorstellen können, hier zu wohnen. Dafür sorgen ein durchdachtes Lichtkonzept, harmonische Farben und stimmige Details.</p>
-          <p>Ich bin <strong class="font-normal text-ink-900">IHK-zertifizierte Home Stagerin</strong> und habe mein Handwerk bei der DGHR gelernt, der Deutschen Gesellschaft für Home Staging und Redesign. Als <strong class="font-normal text-ink-900">Premium-Mitglied der Staging Community</strong>, dem größten Netzwerk von über 250 Home-Staging-Profis im deutschsprachigen Raum, arbeite ich nach festen Qualitätsstandards und bilde mich laufend weiter.</p>
+          <p>Ich bin Khatera Gross, Home Stagerin im Rhein-Main-Gebiet. Angefangen hat alles 2022 mit dem Kauf unseres eigenen Hauses. Seit 2023 arbeite ich fest in der Immobilienbranche und erlebe jede Woche, worauf Kaufinteressenten wirklich achten.</p>
+          <p>Mein eigener Stil ist modern, reduziert und zeitlos. Beim Home Staging zählt aber nur eins: dass sich Ihre Käufer beim Öffnen der Tür sofort vorstellen können, hier zu wohnen. Dafür arbeite ich mit Licht, Farben, Textilien und vielen kleinen Details.</p>
+          <p>Gelernt habe ich bei der <strong class="font-normal text-ink-900">DGHR, der Deutschen Gesellschaft für Home Staging und Redesign</strong>, abgeschlossen mit <strong class="font-normal text-ink-900">IHK-Zertifikat</strong>. Als Premium-Mitglied der Staging Community bilde ich mich laufend weiter.</p>
         </div>
         <a href="/ueber-mich" class="btn btn-dark mt-10" data-reveal>Mehr über mich <Arrow /></a>
       </div>

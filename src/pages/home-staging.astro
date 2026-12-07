@@ -60,7 +60,7 @@ const og = await ogBild(wohnEss);
 <Base
   ogImage={og}
   title="Home Staging für Eigentümer im Rhein-Main-Gebiet"
-  description="Home Staging von KG Homestaging: leere oder bewohnte Immobilien verkaufsstark inszenieren. Mehr Anfragen, schnellerer Verkauf, persönliches Angebot."
+  description="Home Staging von Khatera Gross: leere oder bewohnte Immobilien verkaufsstark inszenieren. Mehr Anfragen, schnellerer Verkauf, persönliches Angebot."
   breadcrumbs={[{ name: 'Home Staging', href: '/home-staging' }]}
   schema={[service, faqSchema(fragen)]}
 >
@@ -70,17 +70,17 @@ const og = await ogBild(wohnEss);
     em="verkauft."
     intro="Ich inszeniere Häuser und Wohnungen so, dass Interessenten sich sofort zu Hause fühlen. Mit Gespür für Architektur, Zielgruppe und Licht. Damit Ihre Immobilie schneller und zu einem guten Preis verkauft wird."
     bild={wohnEss}
-    bildAlt="Offener Wohn- und Essbereich nach dem Home Staging von KG Homestaging"
+    bildAlt="Offener Wohn- und Essbereich nach dem Home Staging von Khatera Gross"
     bildPos="45% 50%"
     cta={{ label: 'Kostenlos beraten lassen', href: '/kontakt' }}
-    cta2={{ label: 'Pakete ansehen', href: '#pakete' }}
+    cta2={{ label: 'Leistungen ansehen', href: '#pakete' }}
   />
 
   <Kurzantwort
     class="mb-[var(--section)]"
     frage="Was ist Home Staging?"
     antwort="Home Staging ist die professionelle Inszenierung einer Immobilie für den Verkauf. Leere Räume werden mit Möbeln, Leuchten, Textilien und Kunst eingerichtet, bewohnte Räume werden aufgeräumt, neutralisiert und gezielt ergänzt. So verstehen Käufer Grundriss und Größe sofort und können sich ihr eigenes Leben in den Räumen vorstellen. Das führt zu besseren Exposéfotos, mehr Besichtigungen und meist zu einem schnelleren Verkauf mit weniger Preisnachlass."
-    fakten={[{ label: 'Für', wert: 'leere und bewohnte Immobilien' }, { label: 'Aufbau', wert: 'meist 1 Tag' }, { label: 'Möbelmiete', wert: '8 bis 12 Wochen inkl.' }, { label: 'Angebot', wert: 'individuell' }]}
+    fakten={[{ label: 'Für', wert: 'leere und bewohnte Immobilien' }, { label: 'Aufbau', wert: 'meist 1 Tag' }, { label: 'Möbelmiete', wert: '12 Wochen inklusive' }, { label: 'Angebot', wert: 'individuell' }]}
   />
 
   <section class="section bg-linen">
@@ -89,7 +89,7 @@ const og = await ogBild(wohnEss);
       <div class="mt-14 grid gap-px border border-ink-900/10 bg-ink-900/10 md:grid-cols-3">
         {situationen.map((s, i) => (
           <a href={s.href} class="group flex flex-col bg-linen p-8 transition-colors duration-500 hover:bg-paper md:p-10" data-reveal style={`--d:${i}`}>
-            <p class="font-display text-[3rem] leading-none text-cognac-700 italic lining-nums">0{i + 1}</p>
+            <p class="font-display text-[3rem] leading-none text-ink-600 italic lining-nums">0{i + 1}</p>
             <h3 class="mt-6 text-title">{s.titel}</h3>
             <p class="mt-4 flex-1 text-ink-600">{s.text}</p>
             <span class="label mt-8 inline-flex items-center gap-3 text-ink-900">{s.paket} <Arrow class="h-3 w-4 transition-transform duration-500 group-hover:translate-x-1" /></span>
@@ -120,11 +120,11 @@ const og = await ogBild(wohnEss);
     </div>
   </section>
 
-  <section class="section kg-muster bg-linen" id="pakete">
+  <section class="section bg-linen" id="pakete">
     <div class="container-page">
       <div class="grid gap-8 lg:grid-cols-12 lg:items-end">
-        <SectionHead class="lg:col-span-7" label="Pakete" title="Drei Pakete." em="Ein Ziel." />
-        <p class="text-lead text-ink-600 lg:col-span-4 lg:col-start-9" data-reveal>Öffnen Sie ein Paket, um alle Leistungen zu sehen. <a href="/home-staging-kosten" class="link-line text-ink-900">Alles zu den Kosten</a></p>
+        <SectionHead class="lg:col-span-7" label="Leistungen" title="Drei Leistungen." em="Ein persönliches Angebot." />
+        <p class="text-lead text-ink-600 lg:col-span-4 lg:col-start-9" data-reveal>Öffnen Sie ein Paket, um alle Leistungen zu sehen. <a href="/leistungen" class="link-line text-ink-900">Alles zu den Kosten</a></p>
       </div>
       <div class="mt-14"><Pakete /></div>
     </div>

@@ -111,3 +111,17 @@ Wartet auf Khatera:
 - **Porträt:** Hochauflösende Fassung aus dem Drive-Ordner „Poträt“ ersetzt das hochskalierte Bild.
 - **Offen:** Die drei Originalfotos aus der Präsentation (Kernsanierung, fertig saniert, gestaged) für einen echten Vorher/Nachher-Regler auf Fix & Flip.
 
+## Briefing vom 3.12. (umgesetzt am 7.12.)
+
+- **Name:** überall „Khatera Gross Home Staging“ statt „KG Homestaging“ (Verwechslungsgefahr mit Kommanditgesellschaft). Seitentitel, Texte, Bildunterschriften, Copyright, Google-Daten, `llms.txt`.
+- **Logo:** Wortmarke „KHATERA GROSS | HOME STAGING“ aus den Original-Buchstaben, Strich etwas kräftiger, im Header größer. Auf hellem Grund Espresso, auf Fotos Creme. Monogramm komplett entfernt (Header, Footer, Hintergrundmuster). Favicon und App-Icon: schlichtes K in Espresso.
+- **Farben:** nur noch Espresso, Creme, Leinen und Cognac. Karamell und Zusatz-Beige entfernt, kursive Akzente in Espresso, Linien in Espresso 15 %, Zitat-Block in Espresso, Gold nur für die Google-Sterne. KG-Muster hinter den Leistungen entfernt.
+- **Navigation:** „Pakete“ heißt jetzt „Leistungen“. Neue Adresse `/leistungen`, `/home-staging-kosten` leitet per 301 weiter. Footer-Spalte „Studio“ heißt „Khatera Gross Home Staging“.
+- **Evernest Wiesbaden** dezent als Kooperation: Kurz-erklärt-Kasten, Seite Für Makler (eigener Block), Footer.
+- **Startseite:** neuer Hero-Text, ruhige Vertrauensleiste ohne Sternchen, neuer Text „Warum Home Staging“, Zielgruppen-Texte, Über-mich-Abschnitt „Ich richte ein – für Ihre Käufer, nicht für mich.“
+- **Leistungen:** neue Claims, Teil-Staging jetzt mit 12 Wochen Möbelmiete, Angebots-Hinweis und Partner-Vorteil nur noch einmal unter allen drei Leistungen.
+- **Ablauf, Über mich, Für Makler, FAQ, Footer, Abschluss-CTA:** Texte aus dem Briefing übernommen. Neuer Kundenschutz-Block für Makler, Button „Partnergespräch vereinbaren“.
+- **„Bühne“** steht nur noch im Ratgeber-Artikel „Was ist Home Staging?“ (Herkunft des Begriffs aus dem Theater).
+
+Hinweis: Im Briefing waren zwei Stellen beim Kopieren verstümmelt (FAQ „Wer bezahlt das Home Staging?“ und Abschluss-CTA). Ich habe sie sinngemäß ergänzt: „Vermarkten Sie über einen meiner Partnermakler, kann dieser bis zu 50 % der Home-Staging-Kosten übernehmen.“ und „Ihre Immobilie verdient den besten ersten Eindruck. Schicken Sie mir Grundriss und ein paar Fotos.“ **Bitte kurz bestätigen.**
+

@@ -15,8 +15,8 @@ Beschlossen am 11.11.2026: Der Ratgeber bleibt und wird regelmäßig mit neuen B
 
 - Antwort zuerst: Der erste Absatz beginnt mit „**Kurz gesagt:**“ und beantwortet die Frage in drei Sätzen.
 - 600 bis 900 Wörter, eine Tabelle oder Checkliste, 2 bis 3 interne Links (Leistungsseite, Pakete, Kontakt).
-- Absender ist **KG Homestaging**, Autorin Khatera Gross, Ich-Form.
-- **Keine Preise** von KG Homestaging. Angebote sind immer individuell.
+- Absender ist **Khatera Gross Home Staging**, Autorin Khatera Gross, Ich-Form. Nie „KG“ als Abkürzung.
+- **Keine Preise** von Khatera Gross Home Staging. Angebote sind immer individuell.
 - **Kein virtuelles Staging** anbieten oder empfehlen.
 - Region: Rhein-Main-Gebiet, Musterwohnungen bundesweit. Taunusstein nicht als Sitz nennen.
 - Keine erfundenen Zahlen, Studien oder Kundenstimmen. Marktbeispiele klar als Beispiel kennzeichnen.

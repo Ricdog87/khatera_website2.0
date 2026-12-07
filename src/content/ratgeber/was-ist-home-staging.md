@@ -25,7 +25,7 @@ In Deutschland wurde das Konzept erst spät übernommen, gewinnt aber seit den 2
 
 ## Wie funktioniert Home Staging in der Praxis?
 
-Zuerst wird die gesamte Immobilie analysiert. Daraus entsteht ein Konzept, das genau auf Zielgruppe und Markt zugeschnitten ist. Es geht dabei nicht nur darum, Möbel umzustellen oder Deko mitzubringen. Jeder Raum bekommt seine eigene Bühne, auf der er seine Stärken zeigen kann. Dazu gehören Möbel und Accessoires ebenso wie Licht, Farben und Raumaufteilung.
+Zuerst wird die gesamte Immobilie analysiert. Daraus entsteht ein Konzept, das genau auf Zielgruppe und Markt zugeschnitten ist. Es geht dabei nicht nur darum, Möbel umzustellen oder Deko mitzubringen. Jeder Raum bekommt eine klare Funktion und zeigt seine Stärken. Dazu gehören Möbel und Accessoires ebenso wie Licht, Farben und Raumaufteilung.
 
 Besonders **leerstehende Immobilien** profitieren enorm. Käufern fällt es schwer, sich in leeren Räumen vorzustellen, wie sie dort leben würden. Ein leerer Raum wirkt auf Fotos oft kleiner, als er ist, und gibt keine Orientierung, wo Sofa, Esstisch oder Bett stehen könnten. Durch Möbel und Dekoration entsteht eine Wohnwelt, in der sich Interessenten wiederfinden.
 
@@ -36,4 +36,4 @@ Besonders **leerstehende Immobilien** profitieren enorm. Käufern fällt es schw
 - **Bauträger**, die Neubauten und Musterwohnungen erlebbar machen wollen
 - **Vermieter**, die möblierte oder hochwertige Wohnungen schneller und an passende Mieter vermieten möchten
 
-Sie möchten wissen, was Home Staging für Ihre Immobilie bringt? In einem kostenlosen Erstgespräch schaue ich mir Grundriss und Fotos an und sage Ihnen ehrlich, welches Paket sich lohnt.
+Sie möchten wissen, was Home Staging für Ihre Immobilie bringt? In einem kostenlosen Erstgespräch schaue ich mir Grundriss und Fotos an und sage Ihnen ehrlich, welche Leistung sich lohnt.

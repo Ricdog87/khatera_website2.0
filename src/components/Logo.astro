@@ -1,20 +1,20 @@
 ---
 // Logo als CSS-Maske: eine gecachte SVG-Datei für alle Seiten, Farbe über currentColor.
-import wortmarke from '../assets/brand/kg-homestaging.svg';
-import gestapelt from '../assets/brand/kg-homestaging-gestapelt.svg';
-import monogramm from '../assets/brand/monogramm.svg';
+// Auf hellem Grund Espresso, auf Fotos und dunklen Flächen Creme. Kein Monogramm mehr (Briefing 3.12.).
+import zeile from '../assets/brand/khatera-gross-home-staging.svg';
+import gestapelt from '../assets/brand/khatera-gross-home-staging-gestapelt.svg';
 
 interface Props {
-  /** wortmarke: KG | HOMESTAGING in einer Zeile, gestapelt: KG groß über HOMESTAGING, monogramm: KG-Zeichen */
-  variant?: 'wortmarke' | 'gestapelt' | 'monogramm';
+  /** zeile: KHATERA GROSS | HOME STAGING in einer Zeile, gestapelt: HOME STAGING unter KHATERA GROSS */
+  variant?: 'zeile' | 'gestapelt';
   class?: string;
 }
-const { variant = 'wortmarke', class: className } = Astro.props;
-const svg = { wortmarke, gestapelt, monogramm }[variant];
+const { variant = 'zeile', class: className } = Astro.props;
+const svg = { zeile, gestapelt }[variant];
 ---
 
 <span
-  class:list={['logo-mask block w-full bg-current', className]}
+  class:list={['logo-mask bg-current', className ?? 'block w-full']}
   style={`aspect-ratio:${svg.width}/${svg.height};--logo:url(${svg.src})`}
   aria-hidden="true"
 ></span>

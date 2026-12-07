@@ -29,6 +29,8 @@ const redirects = {
   '/old-home': '/',
   '/home-backup': '/',
   '/makler': '/makler-bautraeger',
+  '/home-staging-kosten': '/leistungen',
+  '/pakete': '/leistungen',
 };
 
 /**

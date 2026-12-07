@@ -2,23 +2,19 @@
 import Logo from './Logo.astro';
 import Arrow from './Arrow.astro';
 import GoogleBewertung from './GoogleBewertung.astro';
-import { company, orte } from '../config/site';
+import { company, kooperation, orte } from '../config/site';
 
 const year = new Date().getFullYear();
 ---
 
 <footer class="on-dark relative isolate overflow-hidden bg-espresso-950 text-paper">
-  <!-- Großes Monogramm Ton in Ton, wie auf der Visitenkarte -->
-  <div class="pointer-events-none absolute -top-[14%] -right-[18%] -z-10 w-[min(80vw,620px)] text-white/[0.03] md:-right-[6%]" aria-hidden="true">
-    <Logo variant="monogramm" />
-  </div>
   <div class="container-page pt-[var(--section)] pb-10">
     <div class="grid gap-14 lg:grid-cols-12">
       <div class="lg:col-span-6">
-        <p class="label rule text-caramel-400">Kontakt</p>
-        <p class="mt-6 font-display text-headline text-paper">Lassen Sie uns Ihre Immobilie <em class="text-caramel-400">in Szene setzen.</em></p>
+        <p class="label rule text-mist">Kontakt</p>
+        <p class="mt-6 font-display text-headline text-paper">Lassen Sie uns Ihre Immobilie <em class="text-paper">verkaufsfertig machen.</em></p>
         <div class="mt-10 flex flex-wrap gap-3">
-          <a href="/kontakt" class="btn btn-light">Paket anfragen <Arrow /></a>
+          <a href="/kontakt" class="btn btn-light">Angebot anfragen <Arrow /></a>
           <a href={company.phoneHref} class="btn btn-ghost lining-nums tabular-nums">{company.phone}</a>
         </div>
         <GoogleBewertung variant="button" ton="dunkel" class="mt-6" />
@@ -26,23 +22,23 @@ const year = new Date().getFullYear();
 
       <div class="grid gap-10 text-small sm:grid-cols-3 lg:col-span-6 lg:pt-3">
         <div>
-          <p class="label text-caramel-400">Leistungen</p>
+          <p class="label text-mist">Leistungen</p>
           <ul class="mt-5 space-y-2.5 text-mist">
             <li><a class="hover:text-paper" href="/home-staging">Home Staging</a></li>
             <li><a class="hover:text-paper" href="/musterwohnungen">Musterwohnungen</a></li>
             <li><a class="hover:text-paper" href="/fix-and-flip">Fix &amp; Flip</a></li>
             <li><a class="hover:text-paper" href="/makler-bautraeger">Für Makler</a></li>
-            <li><a class="hover:text-paper" href="/home-staging-kosten">Pakete &amp; Ablauf</a></li>
+            <li><a class="hover:text-paper" href="/leistungen">Leistungen &amp; Ablauf</a></li>
           </ul>
         </div>
         <div>
-          <p class="label text-caramel-400">Regionen</p>
+          <p class="label text-mist">Regionen</p>
           <ul class="mt-5 space-y-2.5 text-mist">
             {orte.map((o) => <li><a class="hover:text-paper" href={`/home-staging-${o.slug}`}>Home Staging {o.name}</a></li>)}
           </ul>
         </div>
         <div>
-          <p class="label text-caramel-400">Studio</p>
+          <p class="label text-mist">Khatera Gross Home Staging</p>
           <ul class="mt-5 space-y-2.5 text-mist">
             <li><a class="hover:text-paper" href="/ueber-mich">Über mich</a></li>
             <li><a class="hover:text-paper" href="/projekte">Projekte</a></li>
@@ -51,17 +47,18 @@ const year = new Date().getFullYear();
           </ul>
           <address class="mt-8 not-italic text-mist">
             Rhein-Main-Gebiet<br />
-            <a class="hover:text-paper" href={`mailto:${company.email}`}>{company.email}</a>
+            <a class="hover:text-paper" href={`mailto:${company.email}`}>{company.email}</a><br />
+            <span class="mt-3 inline-block">Kooperationspartner: {kooperation}</span>
           </address>
         </div>
       </div>
     </div>
 
-    <div class="mt-[var(--section)] text-caramel-400" aria-hidden="true">
-      <Logo variant="gestapelt" class="w-full max-w-[300px]" />
+    <div class="mt-[var(--section)] text-paper" aria-hidden="true">
+      <Logo variant="gestapelt" class="block w-full max-w-[320px]" />
     </div>
 
-    <div class="mt-10 flex flex-col gap-4 border-t border-white/10 pt-6 text-[0.8125rem] text-mist sm:flex-row sm:items-center sm:justify-between">
+    <div class="mt-10 flex flex-col gap-4 border-t border-paper/15 pt-6 text-[0.8125rem] text-mist sm:flex-row sm:items-center sm:justify-between">
       <p>© {year} {company.name} · {company.region}</p>
       <ul class="flex gap-6">
         <li><a class="hover:text-paper" href="/impressum">Impressum</a></li>
